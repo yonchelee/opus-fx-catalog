@@ -8947,6 +8947,29 @@
 "level": 1
 },
 {
+"id": "tong-fable:aijoey-960815",
+"src": "tong-fable",
+"slug": "aijoey-960815",
+"author": "aijoey",
+"post_url": "https://x.com/aijoey/status/2124853490165960815",
+"video_url": "",
+"prompt_url": "https://github.com/tong0619453646-dev/awesome-claude-fable-5.2-video-prompts/blob/main/README.md#games-16",
+"model": "Fable 5.2",
+"category": "interactive",
+"tech": [
+"playable"
+],
+"prompt": "build out a realistic gameboy color device with a demo of a gameboy color game on screen",
+"partial": false,
+"added": "2026-12-13",
+"fx": [
+"game"
+],
+"needs": [],
+"level": 1,
+"title": "Playable Game Boy Color Device Demo"
+},
+{
 "id": "tong-fable:akokoi1-491817",
 "src": "tong-fable",
 "slug": "akokoi1-491817",
@@ -8969,6 +8992,51 @@
 "mp4": "https://github.com/user-attachments/assets/3b66ed21-9f83-460b-928e-2120e6aa3d4b",
 "likes": 17,
 "likes_at": "2026-12-11"
+},
+{
+"id": "tong-fable:askklaus-349400",
+"src": "tong-fable",
+"slug": "askklaus-349400",
+"author": "askKlaus",
+"post_url": "https://x.com/askKlaus/status/2126181134178349400",
+"video_url": "",
+"prompt_url": "https://github.com/tong0619453646-dev/awesome-claude-fable-5.2-video-prompts/blob/main/README.md#3d-scenes-19",
+"model": "Fable 5.2",
+"category": "3d",
+"tech": [
+"threejs"
+],
+"prompt": "Build a single-file HTML page using Three.js: a helicopter flying through a storm at night over the ocean. Rain, lightning, rough waves, searchlight, and a slowly orbiting camera. No external assets, everything in code.",
+"partial": false,
+"added": "2026-12-13",
+"fx": [
+"3d",
+"liquid"
+],
+"needs": [],
+"level": 1,
+"title": "Single-File Three.js Storm Helicopter Over Ocean"
+},
+{
+"id": "tong-fable:aug5thmusic-414392",
+"src": "tong-fable",
+"slug": "aug5thmusic-414392",
+"author": "aug5thmusic",
+"post_url": "https://x.com/aug5thmusic/status/2119879973318414392",
+"video_url": "",
+"prompt_url": "https://github.com/tong0619453646-dev/awesome-claude-fable-5.2-video-prompts/blob/main/README.md#music-13",
+"model": "Fable 5.2",
+"category": "explainer",
+"tech": [],
+"prompt": "In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 time, G minor. Use two staves -- soprano and alto on the top staff, tenor and bass on the bottom staff. Respond with only the code block.",
+"partial": false,
+"added": "2026-12-13",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "Bach-style 4-part chorale in G minor via LilyPond"
 },
 {
 "id": "tong-fable:aug5thmusic-480107",
@@ -9098,6 +9166,27 @@
 "likes_at": "2026-12-11"
 },
 {
+"id": "tong-fable:fabianstelzer-476224",
+"src": "tong-fable",
+"slug": "fabianstelzer-476224",
+"author": "fabianstelzer",
+"post_url": "https://x.com/fabianstelzer/status/2125461266999476224",
+"video_url": "",
+"prompt_url": "https://github.com/tong0619453646-dev/awesome-claude-fable-5.2-video-prompts/blob/main/README.md#short-film-13",
+"model": "Fable 5.2",
+"category": "motion",
+"tech": [],
+"prompt": "hey Fable, please create a short film about the singularity, fast take off scenario. Do it in MS Paint style, use the Glif MCP for your media needs.",
+"partial": false,
+"added": "2026-12-13",
+"fx": [
+"paint"
+],
+"needs": [],
+"level": 1,
+"title": "MS Paint Style Singularity Short Film"
+},
+{
 "id": "tong-fable:himanshutwtxs-900304",
 "src": "tong-fable",
 "slug": "himanshutwtxs-900304",
@@ -9194,6 +9283,54 @@
 "mp4": "https://github.com/user-attachments/assets/8a25fd28-1ad4-4b78-b175-41758d66148b",
 "likes": 194,
 "likes_at": "2026-12-11"
+},
+{
+"id": "tong-fable:rewind02-057186",
+"src": "tong-fable",
+"slug": "rewind02-057186",
+"author": "rewind02",
+"post_url": "https://x.com/rewind02/status/2120498751773057186",
+"video_url": "",
+"prompt_url": "https://github.com/tong0619453646-dev/awesome-claude-fable-5.2-video-prompts/blob/main/README.md#3d-scenes-15",
+"model": "Fable 5.2",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "create a low poly floating island scene in blender using blender mcp",
+"partial": false,
+"added": "2026-12-13",
+"fx": [
+"3d"
+],
+"needs": [
+"blender"
+],
+"level": 3,
+"title": "Low-poly floating island via Blender MCP"
+},
+{
+"id": "tong-fable:rewind02-771643",
+"src": "tong-fable",
+"slug": "rewind02-771643",
+"author": "rewind02",
+"post_url": "https://x.com/rewind02/status/2125243173651771643",
+"video_url": "",
+"prompt_url": "https://github.com/tong0619453646-dev/awesome-claude-fable-5.2-video-prompts/blob/main/README.md#3d-scenes-18",
+"model": "Fable 5.2",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "turn these osm paths into splines and shape mesh terrain under them",
+"partial": false,
+"added": "2026-12-13",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "OSM Paths to Spline Terrain Shaping"
 },
 {
 "id": "tong-fable:rute1203d-391540",
@@ -9390,6 +9527,27 @@
 "mp4": "https://github.com/user-attachments/assets/768c8130-3fc8-40c6-843d-e396e450a89d",
 "likes": 14,
 "likes_at": "2026-12-11"
+},
+{
+"id": "tong-fable:zrymiller-835137",
+"src": "tong-fable",
+"slug": "zrymiller-835137",
+"author": "ZryMiller",
+"post_url": "https://x.com/ZryMiller/status/2120327199496835137",
+"video_url": "",
+"prompt_url": "https://github.com/tong0619453646-dev/awesome-claude-fable-5.2-video-prompts/blob/main/README.md#motion-graphics-31",
+"model": "Fable 5.2",
+"category": "motion",
+"tech": [],
+"prompt": "I want you to create or find a tool you can use to generate an oil painting that allows you to take a video of you making each stroke. Then I want you to make a painting and video it of what it feels like to be you.",
+"partial": false,
+"added": "2026-12-13",
+"fx": [
+"paint"
+],
+"needs": [],
+"level": 1,
+"title": "Stroke-by-stroke oil painting self-portrait video"
 },
 {
 "id": "yihui-fable:0kncn-543073",
