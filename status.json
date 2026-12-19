@@ -1,53 +1,53 @@
 {
- "updated": "2026-12-19T00:32:30Z",
- "run_id": "50418149853",
+ "updated": "2026-12-19T23:56:04Z",
+ "run_id": "50555971113",
  "mode": "daily",
  "stages": {
   "sync": {
-   "last_attempt": "2026-12-19T00:27:42Z",
+   "last_attempt": "2026-12-19T23:51:27Z",
    "ok": true,
    "message": "wrote /home/runner/work/opus-fx-catalog/opus-fx-catalog/catalog.json (1216 rows) - commit and push it",
-   "last_success": "2026-12-19T00:27:42Z"
+   "last_success": "2026-12-19T23:51:27Z"
   },
   "discover": {
-   "last_attempt": "2026-12-19T00:27:42Z",
+   "last_attempt": "2026-12-19T23:51:27Z",
    "ok": true,
-   "message": "후보 92 새로 · 공개 1 · 보류 90 · 중단  / enrich: core",
-   "last_success": "2026-12-19T00:27:42Z"
+   "message": "후보 75 새로 · 공개 0 · 보류 73 · 중단  / enrich: core",
+   "last_success": "2026-12-19T23:51:27Z"
   },
   "stars": {
-   "last_attempt": "2026-12-19T00:27:42Z",
+   "last_attempt": "2026-12-19T23:51:27Z",
    "ok": true,
-   "message": "별 기록 2256",
-   "last_success": "2026-12-19T00:27:42Z"
+   "message": "별 기록 2276",
+   "last_success": "2026-12-19T23:51:27Z"
   },
   "build": {
-   "last_attempt": "2026-12-19T00:27:42Z",
+   "last_attempt": "2026-12-19T23:51:27Z",
    "ok": true,
    "message": "생성·검증 통과",
-   "last_success": "2026-12-19T00:27:42Z"
+   "last_success": "2026-12-19T23:51:27Z"
   },
   "publish": {
-   "last_attempt": "2026-12-19T00:27:42Z",
+   "last_attempt": "2026-12-19T23:51:27Z",
    "ok": true,
-   "message": "지난 실행 50193024490 공개됨",
-   "last_success": "2026-12-18T00:36:14Z"
+   "message": "지난 실행 50418149853 공개됨",
+   "last_success": "2026-12-19T00:32:30Z"
   }
  },
  "last_run": {
-  "run_id": "50418149853",
+  "run_id": "50555971113",
   "mode": "daily",
-  "at": "2026-12-19T00:32:30Z",
+  "at": "2026-12-19T23:56:04Z",
   "exit": 0,
-  "candidates_new": 92,
-  "published_new": 1,
-  "held_new": 90,
+  "candidates_new": 75,
+  "published_new": 0,
+  "held_new": 73,
   "withdrawn": 0,
   "rejudged": 0,
   "rejudge_left": 0,
-  "source_new": 0,
-  "rejected_new": 2,
-  "stars_updated": 2256,
+  "source_new": 2,
+  "rejected_new": 0,
+  "stars_updated": 2276,
   "stars_failed": 0,
   "stop": " / enrich: core",
   "errors": 0
