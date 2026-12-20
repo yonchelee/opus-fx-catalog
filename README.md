@@ -25,6 +25,7 @@ Claude(Opus 5.5 등)로 실제 만들어진 모션그래픽·3D·셰이더·인�
 - [Sam1983Aing/flat-to-3d](https://github.com/Sam1983Aing/flat-to-3d) — MIT (`src: sam-flat3d` 항목, 건축 도면 → 스크롤 3D 시작 프롬프트 7종, 수동)
 - [yihui-dev/awesome-fable5-2-videos](https://github.com/yihui-dev/awesome-fable5-2-videos) — MIT (`src: yihui-fable` 항목, Fable 5.2 작품 중 작성자가 프롬프트를 공개한 21편, 수동)
 - [tong0619453646-dev/awesome-claude-fable-5.2-video-prompts](https://github.com/tong0619453646-dev/awesome-claude-fable-5.2-video-prompts) — CC BY 4.0 (`src: tong-fable` 항목, Fable 5.2 프롬프트 중 겹치지 않는 25편(2026-11-22 18편, 2026-12-13 7편), 수동, 출처 표기 필요)
+- [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) — MIT (`src: vincent-mg15` 항목, Opus 5.5로 만든 모션디자인 스타일 15종의 10초 영상·전체 프롬프트, 수동)
 
 새 소스가 추가되면 `sources.json`과 이 목록에 함께 기록합니다.
 

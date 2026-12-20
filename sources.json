@@ -53,6 +53,18 @@
   "note": "Fable 5.2 프롬프트 33편, 작성자 게시 원문 그대로(CC BY 4.0, 출처 표기 필요). yihui-fable 과 겹치는 15편 제외 18편 반영(2026-11-22). 원본 complete:false 표기는 prompt_partial 로 옮김. 제목은 모음 작성자가 붙인 것."
  },
  {
+  "id": "vincent-mg15",
+  "name": "Vincentwei1021/mg-styles-15",
+  "type": "manual",
+  "repo": "Vincentwei1021/mg-styles-15",
+  "branch": "main",
+  "path": "prompts/*.md",
+  "prompt_url_tpl": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/{slug}.md",
+  "model": "Opus 5.5",
+  "status": "manual",
+  "note": "모션디자인 스타일 15종(셀·등축·3D·리퀴드·모프·HUD 등)을 Opus 5.5가 코드로 만든 10초 영상과 전체 프롬프트·소스(MIT). 저장소 작성자가 직접 만든 작품이며 영상·소스가 함께 공개됨. 프롬프트는 각 파일 '提示词' 블록 원문 그대로(앞부분 중국어 사용법 안내 제외). 2026-12-21 주간 Routine 채택."
+ },
+ {
   "id": "yihui",
   "name": "yihui-dev/awesome-opus5-5-videos",
   "type": "videos_json",
