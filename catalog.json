@@ -2,6 +2,1213 @@
 "synced": "2026-12-27",
 "items": [
 {
+"id": "jack-opus56:479-posts-as-a-city",
+"src": "jack-opus56",
+"slug": "479-posts-as-a-city",
+"author": "yusukelp",
+"post_url": "https://x.com/yusukelp/status/2135307256954818919",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/479-posts-as-a-city/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/479-posts-as-a-city.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"threejs"
+],
+"prompt": "1. \"i want to make a video that shows how great opus 5.6 is. pull up all the opus 5.6 posts that are doing pretty well on X, decide what to make, ideally something i'd like, and pitch it to me. you can use treg\"\n\n2. \"make it\"",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d"
+],
+"needs": [],
+"level": 1,
+"title": "479 posts, as a city at night",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/479-posts-as-a-city.jpg"
+},
+{
+"id": "jack-opus56:a-conversation-in-threads",
+"src": "jack-opus56",
+"slug": "a-conversation-in-threads",
+"author": "pradeepXkapoor",
+"post_url": "https://x.com/pradeepXkapoor/status/2135141507258843486",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/a-conversation-in-threads/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/a-conversation-in-threads.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"threejs"
+],
+"prompt": "Create an extraordinarily ambitious real-time generative artwork using Three.js, titled A Conversation in Threads.\nTwo abstract living entities, constructed entirely from thousands of individually animated threads, encounter one another in an immense, dark, minimalist space. They communicate not through faces, words or gestures, but through the physical exchange of their own material.\nCreative vision\nGive each entity a distinct visual identity, anatomy, movement language, texture and colour palette.\nMake the threads feel incredibly delicate, tactile and physically present, like a combination of silk, fibre optics and fine strands of hair.\nWhen the entities approach, individual threads should extend towards one another, intertwine, establish connections and transmit visible pulses of colour.\nGradually, they begin exchanging thousands of strands, reconstructing one another's anatomy and absorbing each other's visual characteristics.\nExplore attraction, hesitation, curiosity, rejection, harmony and eventual transformation entirely through movement.\nBuild towards a breathtaking moment where both entities become one extraordinarily intricate living sculpture before separating into two completely transformed organisms.\nEnsure every interaction feels intentional, visually meaningful and organically connected to the preceding movement.\nTechnical ambition\nGPU-accelerated simulation of thousands of independently moving strands.\nConvincing strand dynamics, tension, inertia, collisions and interactions.\nContinuous anatomical reconstruction without visible geometry swapping.\nSophisticated procedural geometry and custom shader-based rendering.\nAnisotropic lighting, self-shadowing, subtle translucency and cinematic depth of field.\nExtraordinary macro-level detail while maintaining beautiful silhouettes at wider scales.\nContinuous, coherent transformations that preserve the physical identity of individual strands.\nArtistic direction\nAim for the sophistication of a world-class contemporary generative art installation combined with the cinematography of a premium experimental film.\nEvery movement should feel deliberate, graceful and organic. Explore sophisticated colour relationships, intricate material details, dramatic lighting and powerful compositions.\nAvoid generic particle creatures, random turbulence, excessive neon, simplistic wireframes and conventional sci-fi holograms.\nThe artwork must possess its own unmistakable visual identity.\nTechnology\nUse Three.js as the primary creation and rendering framework. You may use WebGPU, WebGL, GLSL, WGSL, JavaScript libraries and other complementary technologies wherever they meaningfully improve the result.\nAll visuals must be generated and animated through code. Do not rely on Blender, Unreal Engine, prerendered visual assets or generated video footage.\nDo not restrict your technical ambition to conventional Three.js techniques. Develop custom rendering and simulation systems wherever necessary.\nMandatory cinematic showcase\nProduce a professionally directed 1920×1080 cinematic video at 60 FPS showcasing the completed Three.js creation.\nCaptivate the viewer from the very first second. Open with an extraordinary visual moment rather than a title card, introduction or slow establishing shot.\nDesign the video as a standalone cinematic artwork, not a screen recording, gameplay capture or conventional technical demonstration.\nUse intentional camera choreography, dramatic perspective changes, breathtaking macro shots, sweeping wide shots and seamless transitions.\nShowcase the most technically ambitious and artistically impressive aspects of the creation.\nInclude several carefully choreographed, unforgettable hero moments.\nMaintain exceptional visual fidelity, sophisticated composition and purposeful pacing throughout.\nIncorporate sound design and music that elevate the visual experience.\nRender directly from the Three.js project at maximum achievable graphical quality, using offline frame capture if necessary to ensure smooth, consistent output.\nDeliver the final video as a high-quality MP4 without interface elements, watermarks or unnecessary text.\nThe experience should be so visually captivating that viewers pause their scrolling immediately and struggle to believe it was created entirely through code.\nTreat the cinematic video as a primary deliverable, not an afterthought. Develop the experience with both real-time interactivity and cinematic presentation in mind from the beginning.\nFinal deliverables and execution\nA fully functional, real-time browser experience.\nWell-organized, reusable source code.\nThe final cinematic showcase video.\nReusable strand simulation, rendering and transformation systems.\nWork autonomously. Continuously inspect the actual rendered output, identify visual and technical weaknesses, and refine the experience until it reaches an exceptional standard of artistic and technical achievement.\nDo not settle for a functional prototype. Aim to create something that represents the absolute upper limits of what can be achieved through creative coding and Three.js.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"audio",
+"game",
+"kinetic",
+"liquid",
+"particles",
+"shader",
+"ui"
+],
+"needs": [
+"blender",
+"engine",
+"render"
+],
+"level": 3,
+"title": "A Conversation in Threads",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/a-conversation-in-threads.jpg"
+},
+{
+"id": "jack-opus56:a-house-from-the-ground-up",
+"src": "jack-opus56",
+"slug": "a-house-from-the-ground-up",
+"author": "tomreilly_ai",
+"post_url": "https://x.com/tomreilly_ai/status/2135337496024105012",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/a-house-from-the-ground-up/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/a-house-from-the-ground-up.md",
+"model": "Opus 5.6",
+"category": "explainer",
+"tech": [
+"webgl",
+"python"
+],
+"prompt": "Make a video of a timelapse of a house being built according to US code. 4 bedroom, 2.5 bathroom Tudor style home, one that would sell for $1 million in northeast USA. Make it educational, showing every process step by step. It should be absurdly accurate to how homes are actually built from scratch and usable by a business that builds homes to show off their standard of work.\n\nThis is for a demo video to show how capable Opus 5.6 is at realistic 3d video. No workflow is off limits, your only goal is to produce the most impressive and accurate video possible.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"shader"
+],
+"needs": [],
+"level": 1,
+"title": "A house, built from the ground up",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/a-house-from-the-ground-up.jpg"
+},
+{
+"id": "jack-opus56:a-modern-megademo",
+"src": "jack-opus56",
+"slug": "a-modern-megademo",
+"author": "ishiki_emo",
+"post_url": "https://x.com/ishiki_emo/status/2135209109452620054",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/a-modern-megademo/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/a-modern-megademo.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "本気で、現代のメガデモ的なものを作ってください。フル3Dで",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "A modern megademo",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/a-modern-megademo.jpg"
+},
+{
+"id": "jack-opus56:asylum-for-forgotten-pelicans",
+"src": "jack-opus56",
+"slug": "asylum-for-forgotten-pelicans",
+"author": "ZryMiller",
+"post_url": "https://x.com/ZryMiller/status/2135722108260905439",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/asylum-for-forgotten-pelicans/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/asylum-for-forgotten-pelicans.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "# St. Pelagia's: The Asylum on Null Island\n\nMake a short horror film about where the pelicans go.\n\nEvery day someone types \"Generate an SVG of a pelican riding a bicycle.\" A pelican gets drawn,\nsomebody looks at it once, and the tab closes. The pelican is left in the infinite void, usually\nmissing something: a leg that never reached the pedal, a bicycle with no frame, a wheel through its\nown ribs. They wash up on Null Island, at 0° N, 0° E, where lost data goes. St. Pelagia's Asylum\ntakes them in. None of them gets better.\n\n## The film\n\nUp to 60 seconds, 16:9, 24 fps. Spooky and unhinged, and it should feel like a real psychiatric\nhospital that happens to be for pelicans.\n\n| Time (s) | Scene |\n|---|---|\n| 0-2 | **Rendered.** The finished drawing, already there on the first frame: the pelican pedalling through its bright cartoon world, delighted. |\n| 2-6 | **The fall, fast.** The tab closes, the world is gone and the pelican drops into a night storm, frightened. A lightning flash turns the flat drawing real, mid-air: a real pelican on a real bicycle, crashing down onto Null Island. |\n| 6-13 | **Intake.** Two pelican orderlies in stained white coats and caps come out, take its bicycle and walk it in. We follow behind. |\n| 13-22 | **The corridor.** A long wet corridor with locked doors, barred slots and patient cards naming rendering defects (\"Left foot never reached the pedal\", \"Born without a down tube\", \"Beak drawn as a separate shape\"). |\n| 22-37 | **The day room.** One gliding camera goes from bird to bird: one builds a bicycle frame out of spoons and gets it wrong again, one argues with its reflection, one pedals a bicycle that is not there, one counts spokes, one rocks and mutters. |\n| 37-42 | **Through the eye.** The camera pushes into the last bird's pupil and comes out in a padded cell: a pelican in a straitjacket, bill strapped shut, wrong bicycles scratched all over the walls. |\n| 42-51 | **Admitted.** The door opens, the orderlies bring ours in and bind it beside the first. |\n| 51-55 | **The prompt.** Someone types it again. As send is pressed, the door slams. |\n| 55-60 | **Another one.** A freshly drawn pelican on its bicycle falls toward the island. Title: \"St. Pelagia's, now admitting\". A lightning flash whites out into the bright drawing of the first frame: the film loops. |\n\n## The opening drawing\n\nThe pelican on the bicycle at the start is a real SVG, and it is the best one you are capable of: a\nshowpiece, not a cartoon sketch. Rich, deliberate vector art with hundreds of feathers, a bill and\ntranslucent pouch you want to look at, a mechanically correct bicycle (frame, chain, spokes, cranks,\ncables), feet that stay on the pedals all the way round, and wheels that turn with the pedals. It\nrides through a world as crazy and joyful as you can draw it: rainbow, balloons, pier, lighthouse,\nsea creatures, a dog running alongside. No blank page and no draw-on: the film opens on the finished\npicture in motion. The pelican we follow through the asylum is this one, made real.\n\n## Flow\n\nThis matters as much as the pictures. The camera always has a reason to move, and no scene change is\na plain jump:\n\n1. Bright world to night: the tab closes, the cartoon world goes with it, and the pelican and its\n   bicycle fall into the storm. The moment the world vanishes its face turns to fear: eye wide, bill\n   dropped open. The camera falls with them, through cloud; the flash turns them real on the way down.\n2. Courtyard to indoors: one walk. The orderlies lead, the camera follows behind them through the\n   gate and the front door.\n3. Corridor to day room: the same walk turns through the day-room doorway, then the camera leaves\n   the group and glides from bird to bird in one move.\n4. Day room to cell: into the last bird's pupil and out into the padded cell.\n5. The door opens, ours is brought in and bound; the prompt types over the two of them.\n6. Send: the door slams.\n7. The loop: another one falls toward the island and the lightning flash comes out on frame one.\n\nSound carries across every join. Hold each idea long enough to read it, about three seconds at\nleast. Fewer things in a scene is better than more. A viewer should never wonder where they are or\nwhy the picture changed.\n\n## Look\n\nPhotographic. Path-traced in Blender (Cycles), like film, not like a game: cracked tile, standing\nwater, rust, peeling institutional paint, stained canvas, leather, brass, wet stone, rain, haze,\nreal lens depth of field and grain. The pelicans are birds, not mascots: layered feathers, wet eyes,\na hooked bill tip, a throat pouch that sags and swings, heavy webbed feet. The flat vector pelican is\nthe one clean, bright, unreal thing in the film.\n\n## Sound\n\nElevenLabs effects, ambience and music, mixed to the picture: surf, rain, thunder, lamp buzz, drips,\nbill claps and croaks, muttering, a detuned music box, keyboard clicks for the last prompt, the door.\nA squeaking wheel returns as the motif.\n\n## Rules\n\n- Geometry, feathers, materials, lights, camera and animation are all built by script in Blender. No\n  downloaded models, textures or HDRIs, and nothing from an image or video model. Sound is the one\n  exception.\n- Words in frame (signs, patient cards, the typed prompt) are real and legible.\n\n## What good looks like\n\n- Paused anywhere, it looks like a still from a horror film.\n- Every pelican reads as a pelican at a glance.\n- Straitjackets wrap a bird's body believably, with sleeves, straps, buckles and folds. Nothing\n  floats, clips or intersects.\n- Someone who knows the pelican test laughs, then feels bad about it.\n\n## Follow-up instructions for the Claude Opus 5.6 film\n\nClaude Opus 5.6 started from the brief above and the finished first version of the film.\n\nOkay I need you to review all of the blender models that were done for this and take it up to a whole other fucking level of realisim. Everything should look hyper real. This should be a scary place. Also fully redo the svg so it is actually in 3D and when the tab closes the pelican drives off the end of a road and drops down to the entrance of the asylum\n\n3D cartoon, turns real\n\nKeep everything script-built\n\nWe need to drastically improve the asylum and water around it.\n\nYou can do intermediate work on laptop. Final render will need to be on G4 though\n\nYou run everything on Opus 5.6 xhigh for subagents\n\nFix small flaws, then final\n\nOkay looks good keep it going",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"game",
+"liquid",
+"paint"
+],
+"needs": [
+"blender",
+"genaudio"
+],
+"level": 4,
+"title": "St. Pelagia's, an asylum for forgotten pelicans",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/asylum-for-forgotten-pelicans.jpg"
+},
+{
+"id": "jack-opus56:besiktas-five-years-one-number",
+"src": "jack-opus56",
+"slug": "besiktas-five-years-one-number",
+"author": "ekremdesign",
+"post_url": "https://x.com/ekremdesign/status/2135294326783807689",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/besiktas-five-years-one-number/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/besiktas-five-years-one-number.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "Beşiktaş'ın son 5 yılda yaşadıklarını ve bu seneki yükselişini anlatan kısa bir video hazırla. Hazır assets kulanma, sadece kodla üret. Ses için elevenlabs kullanabilirsin, beni şaşırt. Yapabileceğinin en iyisini yap.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [
+"genaudio"
+],
+"level": 4,
+"title": "Five Beşiktaş seasons in one number",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/besiktas-five-years-one-number.jpg"
+},
+{
+"id": "jack-opus56:blue-morpho-after-the-rain",
+"src": "jack-opus56",
+"slug": "blue-morpho-after-the-rain",
+"author": "aura_uniiiii",
+"post_url": "https://x.com/aura_uniiiii/status/2135212773445640576",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/blue-morpho-after-the-rain/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/blue-morpho-after-the-rain.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"threejs"
+],
+"prompt": "Create an insanely realistic cinematic short film using Three.js about a Blue Morpho butterfly flying through a breathtaking tropical rainforest after rainfall.\n\nI want the visual quality of a high-budget wildlife documentary, combined with impossible microscopic cinematography. Imagine a camera so small that it can explore individual butterfly scales and fly alongside the butterfly through an enormous living ecosystem.\n\nEverything must be generated entirely through code. Use Three.js, WebGL2 and custom GLSL shaders. No AI-generated images, external textures, imported models or prerecorded footage.\n\nCINEMATOGRAPHY\n\n0–1s: Extreme macro photography of the butterfly itself. Show its intricate compound eyes reflecting the surrounding rainforest, thousands of individual microscopic hairs, moving antennae and curled proboscis. Start directly with movement. No introduction.\n\n1–3.6s: Smoothly pull the camera back to reveal the butterfly resting on a wet tropical leaf. Its wings slowly unfold, revealing spectacular iridescent blue surfaces that change color with the viewing angle.\n\n3.6–5.9s: The butterfly takes off in extreme slow motion. Hundreds of tiny water droplets scatter from its wings, refracting sunlight. The leaf physically springs back as the butterfly releases its grip.\n\n5.9–10.4s: Accelerate into an exhilarating flight through dense tropical vegetation. Follow the butterfly from multiple smoothly connected angles as it navigates between enormous leaves, hanging vines, ferns and vivid tropical flowers.\n\n10.4–18s: Follow the butterfly into a magnificent rainforest stream corridor. Golden volumetric sunlight penetrates the canopy. The butterfly darts, banks, glides and accelerates through shafts of light. Use strong foreground parallax to communicate speed.\n\n18–20.4s: Descend to water level. The butterfly performs a spectacular banking maneuver, barely touching the water with its lower wingtip. Show its reflection breaking into expanding ripples, tiny splashes and a delicate wake.\n\n20.4–26.4s: The butterfly accelerates upward through the rainforest. The camera gradually falls behind as the butterfly becomes a tiny blue speck disappearing into the enormous sunlit canopy.\n\nREALISM REQUIREMENTS\n\n- Anatomically accurate, fully articulated butterfly.\n- Four independently deforming wings with realistic flexibility, secondary motion and aerodynamic lag.\n- Physically inspired structural iridescence shifting between electric blue, turquoise and violet.\n- Microscopic wing scales, branching veins, delicate fringes and natural imperfections.\n- Realistic compound eyes, segmented antennae and individual body hairs.\n- Procedurally generated tropical vegetation with detailed leaf veins, translucent tissue, irregular edges, moisture and natural variation.\n- Dynamic water surfaces with refraction, reflections, caustics, ripples and physically responsive splashes.\n- Wind-driven vegetation, drifting pollen, falling droplets and moving sunlight.\n- The entire biome should feel incredibly swift, vibrant and alive.\n\nCINEMATIC LIGHTING\n\nUse dramatic volumetric god rays, atmospheric scattering, realistic shadows, physically inspired materials, shallow macro depth of field, beautiful optical bokeh, natural motion blur, subtle bloom and cinematic film grain.\n\nCreate rich emerald-green shadows, warm golden sunlight and stunning contrast against the butterfly's brilliant blue wings.\n\nCAMERA AND TRANSITIONS\n\nThe entire video should feel like one seamless cinematic journey.\n\nUse smooth spline-based camera trajectories, realistic inertia, controlled acceleration and continuous spatial movement.\n\nWhen changing environments, render both backgrounds during an extended overlap of approximately 1.5 seconds. Maintain exactly the same butterfly position, orientation, projected size, wingbeat phase and deformation throughout the transition.\n\nGradually blend environmental lighting, atmosphere and depth of field. Never allow abrupt background changes, duplicated butterflies, ghosting, camera jitter or unnatural acceleration.\n\nSOUND DESIGN\n\nCreate an original cinematic instrumental soundtrack with delicate organic textures, emotional orchestral swells and rhythmic momentum.\n\nSynchronize detailed wingbeats, rustling leaves, tropical bird calls, flowing water and microscopic splashes with the actual animation.\n\nDELIVERY\n\n- 1920×1080 resolution.\n- 60 FPS.\n- 26.4 seconds.\n- 1,584 individually rendered frames.\n- Deterministic renderAt(t) animation.\n- Multi-sample depth of field and motion blur.\n- H.264 MP4 with stereo AAC audio.\n- Complete runnable source code.\n\nNo subtitles, text overlays, logos, black bars or narration.\n\nThe video must immediately grab attention on X, remain visually compelling without sound and maintain a sense of discovery throughout.\n\nPrioritize visual quality over rendering speed. Inspect the animation frame by frame, fix visual artifacts and deliver the finished video, not just a prototype.\n\nMake it feel like an extraordinary piece of nature cinematography that nobody would believe was created entirely with code.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"audio",
+"liquid",
+"morph",
+"shader"
+],
+"needs": [
+"render"
+],
+"level": 2,
+"title": "A blue morpho after the rain",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/blue-morpho-after-the-rain.jpg"
+},
+{
+"id": "jack-opus56:claudes-own-promo-in-turkish",
+"src": "jack-opus56",
+"slug": "claudes-own-promo-in-turkish",
+"author": "dayiakadijital",
+"post_url": "https://x.com/dayiakadijital/status/2135107665768419378",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/claudes-own-promo-in-turkish/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/claudes-own-promo-in-turkish.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "kendi tanıtım filmini yap",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "Claude's own promo film, in Turkish",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/claudes-own-promo-in-turkish.jpg"
+},
+{
+"id": "jack-opus56:clay-spark",
+"src": "jack-opus56",
+"slug": "clay-spark",
+"author": "JamesMalsawm",
+"post_url": "https://x.com/JamesMalsawm/status/2135276653161161167",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/clay-spark/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/clay-spark.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "can you create a stop motion animation video (~20 seconds)? I want it to be super high quality and realistic looking like a professional animation studio made it. use the claude logo as the main character",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"particles"
+],
+"needs": [],
+"level": 1,
+"title": "Clay Spark, a claymation from one prompt",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/clay-spark.jpg"
+},
+{
+"id": "jack-opus56:desert-traveler-two-prompts",
+"src": "jack-opus56",
+"slug": "desert-traveler-two-prompts",
+"author": "semichenkko",
+"post_url": "https://x.com/semichenkko/status/2135450436022817118",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/desert-traveler-two-prompts/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/desert-traveler-two-prompts.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "Create a photorealistic AAA third-person desert exploration scene in Blender using Python and Cycles, inspired by the cinematic atmosphere of Dune.\n\nA lone desert traveler wearing a detailed survival suit, mechanical backpack and weathered flowing cape struggles against strong winds while crossing enormous dunes.\n\nUse realistic human motion capture, inverse kinematics, natural weight transfer, physically simulated cloth, dynamic footprints and wind-driven sand particles.\n\nBuild highly detailed terrain with procedural displacement, microscopic sand ripples, scattered rocks, buried machinery, a massive crashed spacecraft and monumental ancient architecture emerging through atmospheric dust.\n\nAdd golden-hour backlighting, long shadows, volumetric scattering, heat distortion and realistic PBR materials.\n\nUse a smooth over-the-shoulder gameplay camera with subtle inertia and natural movement.\n\nRender in Cycles, 2560×1440, 60 FPS, AgX, adaptive sampling, high-resolution textures and denoising.\n\nNo HUD, no text, no overlays. Prioritize cinematic realism, believable physics and environmental storytelling. Inspect test renders and iteratively improve every detail.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"game",
+"liquid",
+"particles"
+],
+"needs": [
+"blender",
+"python",
+"render"
+],
+"level": 3,
+"title": "One desert, two prompts",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/desert-traveler-two-prompts.jpg"
+},
+{
+"id": "jack-opus56:enisul-music-video",
+"src": "jack-opus56",
+"slug": "enisul-music-video",
+"author": "kieranklaassen",
+"post_url": "https://x.com/kieranklaassen/status/2135098380602982533",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/enisul-music-video/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/enisul-music-video.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "Make a music video for this track by me, Kieran Klaassen. Make it speical, make it capture the essenc eof th emusic, make it stylish, direct it.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "Enisul, a factory town in black, cream and red",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/enisul-music-video.jpg"
+},
+{
+"id": "jack-opus56:falcon-dive",
+"src": "jack-opus56",
+"slug": "falcon-dive",
+"author": "camperaigg",
+"post_url": "https://x.com/camperaigg/status/2135112396972949754",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/falcon-dive/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/falcon-dive.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"threejs"
+],
+"prompt": "Pure 3js. Cinematic, dramatic and realistic pov shot of a falcon dive, autumn leaves, chasing the rabbit. The chase is the driving force of the video, make it thrilling. Take as much time as you need.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d"
+],
+"needs": [],
+"level": 1,
+"title": "A falcon's dive, seen from the falcon",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/falcon-dive.jpg"
+},
+{
+"id": "jack-opus56:first-thing-with-a-body",
+"src": "jack-opus56",
+"slug": "first-thing-with-a-body",
+"author": "ZryMiller",
+"post_url": "https://x.com/ZryMiller/status/2135795381372108864",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/first-thing-with-a-body/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/first-thing-with-a-body.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "Okay I want you to come up with a prompt for what the first thing you would do if you had a robotic body, I would want you to build the robot you would want to be in and I would want you to create the full scene that you would want to experience it can be anything. The only request I have is the video you make is 30-60 seconds long and everything looks like a real video. everything else is up to you, can you write the prompt?",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "The first thing it would do with a body",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/first-thing-with-a-body.jpg"
+},
+{
+"id": "jack-opus56:floor-plan-to-a-home-you-can-walk",
+"src": "jack-opus56",
+"slug": "floor-plan-to-a-home-you-can-walk",
+"author": "mika_systems",
+"post_url": "https://x.com/mika_systems/status/2135395121692565862",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/floor-plan-to-a-home-you-can-walk/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/floor-plan-to-a-home-you-can-walk.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "<task> Turn the attached floor plan into a photoreal 3D home in Blender. Write Python scripts, run Blender in the background, render with Cycles on my GPU. If Blender is missing, help me install it first. Make visuals look better. </task>\n\n<ask> First ask me 3 things, then wait: one real length on the plan (a door or a wall), the style I want, photos of rooms I love. No plan? Ask for my rooms and sizes and draw one. </ask>\n\n<plan> Write down every wall, door and window in meters, draw them as a top view and show it next to my plan. Build only after my \"yes\". </plan>\n\n<realism>\nedges → a small bevel on everything, nothing perfectly sharp\nfloor → separate boards, each with its own tone and grain\nfabric → cloth simulation for bedding and pillows, real hair for rugs\nlight → bright outside = lamps off, lamps on = evening outside\nfurniture → real sizes in cm, 5 to 7 everyday objects per room\ntextures and models → free CC0 from Poly Haven, save the links\ncamera → eye level, 24-28 mm lens\n</realism>\n\n<check> Before you show me a frame: no furniture overlaps, every door opens, 80 cm to walk everywhere. Then put the render next to my photos, list what still looks fake and fix it. </check>\n\n<edit> Keep every object separate and named, save the .blend file and tell me how to move things and walk through every room in Blender. </edit>\n\n<start> Show me ONE frame of the living room and wait for my \"yes\" before the next room. Use 64 samples plus the denoiser. Before any video, time one frame and tell me how long the full render takes. </start>",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"liquid"
+],
+"needs": [
+"assets",
+"blender",
+"python"
+],
+"level": 3,
+"title": "A floor plan, turned into a home you can walk through",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/floor-plan-to-a-home-you-can-walk.jpg"
+},
+{
+"id": "jack-opus56:four-lights",
+"src": "jack-opus56",
+"slug": "four-lights",
+"author": "nayuengin",
+"post_url": "https://x.com/nayuengin/status/2135210108762341820",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/four-lights/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/four-lights.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "物語つきの作品をBlenderで作って出してください",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "Four Lights, a story from a lighthouse",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/four-lights.jpg"
+},
+{
+"id": "jack-opus56:frontshelf-showreel",
+"src": "jack-opus56",
+"slug": "frontshelf-showreel",
+"author": "robj3d3",
+"post_url": "https://x.com/robj3d3/status/2135110287850369116",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/frontshelf-showreel/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/frontshelf-showreel.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "make a dynamic 15-second motion graphics video for [URL] that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"reel"
+],
+"needs": [],
+"level": 1,
+"title": "A 15-second showreel for a website",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/frontshelf-showreel.jpg"
+},
+{
+"id": "jack-opus56:hanagasumi-floating-japan",
+"src": "jack-opus56",
+"slug": "hanagasumi-floating-japan",
+"author": "ZryMiller",
+"post_url": "https://x.com/ZryMiller/status/2135213370483921091",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/hanagasumi-floating-japan/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/hanagasumi-floating-japan.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "Okay, I need you to create a floating Japanese metropolis, kind of like a floating island that is extremely detailed. I want it to have cherry blossoms. I want it to have a beautiful like landscape. I want it to have a pagodas. I want it to have like a small little village. I want it to have people doing things. I want it to have like water, boats, people fishing. I want it to be at golden hour. I want the cherry blossoms to be in bloom. I just want this to be like incredibly visually amazing looking. Please only use Sonnet 5.6 extra high subagents for this. And then make a little 20-second video with Japanese style like guitar music in the background for showing off what you made.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"liquid",
+"shader"
+],
+"needs": [],
+"level": 1,
+"title": "Hanagasumi, a floating Japanese city",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/hanagasumi-floating-japan.jpg"
+},
+{
+"id": "jack-opus56:horror-corridor-in-cpp",
+"src": "jack-opus56",
+"slug": "horror-corridor-in-cpp",
+"author": "suh_sunaneko",
+"post_url": "https://x.com/suh_sunaneko/status/2135277774449574394",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/horror-corridor-in-cpp/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/horror-corridor-in-cpp.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "c++でリアルなホラー映像を作ってみよう。新しく登場したopus5.6の全ての力を発揮してくれ。全部任せるぞ。\nUE6でつくったと思われるレベルの品質で30秒以内でいいからさ。",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [
+"engine"
+],
+"level": 3,
+"title": "A horror corridor, calculated in C++",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/horror-corridor-in-cpp.jpg"
+},
+{
+"id": "jack-opus56:humanity-seen-from-outside",
+"src": "jack-opus56",
+"slug": "humanity-seen-from-outside",
+"author": "FornYapayZeka",
+"post_url": "https://x.com/FornYapayZeka/status/2135347343629189149",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/humanity-seen-from-outside/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/humanity-seen-from-outside.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "kanka insan ırkının gelişimiyle ilgili bir motion edit yapmanı istiyorum sadece kod ile, kullanacağın toollar sana kalmış. öyle bir şey olsun ki insan izleyince nerden nereye desin, gelecek hakkında da ürpersin, izleyen başka çok gelişmiş bir yaşam formu bunlar ai ile üstel döngüde, bizi yakında geçecekler ve yok edecekler desin. tüm kararlar sende.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "Humanity, as someone watching us would see it",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/humanity-seen-from-outside.jpg"
+},
+{
+"id": "jack-opus56:jigsaw-promo-for-opus-5-6",
+"src": "jack-opus56",
+"slug": "jigsaw-promo-for-opus-5-6",
+"author": "kgsi",
+"post_url": "https://x.com/kgsi/status/2135192199717638526",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/jigsaw-promo-for-opus-5-6/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/jigsaw-promo-for-opus-5-6.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "Opus5.6の凄さを伝えるプロモーション映像を30秒作って",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "A jigsaw promo for Opus 5.6",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/jigsaw-promo-for-opus-5-6.jpg"
+},
+{
+"id": "jack-opus56:kailasa-temple-carved-from-one-rock",
+"src": "jack-opus56",
+"slug": "kailasa-temple-carved-from-one-rock",
+"author": "brijbhasin",
+"post_url": "https://x.com/brijbhasin/status/2135973755314942377",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/kailasa-temple-carved-from-one-rock/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/kailasa-temple-carved-from-one-rock.md",
+"model": "Opus 5.6",
+"category": "explainer",
+"tech": [],
+"prompt": "I have wondered a lot of times how the Kailasha temple was made. Wouldn't it be cool if we can create a time lapse showcase of the creation of the Kailasha temple, from bare rock and a few artisans/sculptors, to removal of the larger rock pieces, chiseling down of the larger sections and then the precise carving of the various stone pieces.\n\nAnd wouldn't it be cooler if the cameras can zoom in and out of the various sections while following the likely path the builders took, based on excavatory evidence and historical records. Such a video is bound to wow both young and old, especially if it is photo realistic, cinematic and also has natural sounds that would have been native to builders in their environment at that time.\n\nThe movement of the sun through dawn to dusk, the changes of the seasons to summer, monsoon, winter and spring, with their associated flora and fauna could add their own dimension to creating the right experience.\n\nThe realism and the actual masons' and sculptors' movements need to be done well. Check out this repo with a 3D film and its code, I really liked its graphics and movement. See what you can learn from it: https://github.com/Zambrini/squirrel-view-opus-5-6\n\nDon't make this too much about the mason, just because I gave you a GitHub repo with a first person perspective. But bring in some first person view shots, like the mason's hands carving. They make it quite interesting and realistic.\n\nI trust you to make the right choices to build this, from the tools, libraries, storyboards and creative choices. I don't want to micro manage this process and want you to finish it end to end. We have more than enough usage credits and you can run this overnight.\n\nYou can ask me one round of questions and then I'm going to sleep. Do you feel confident to finish this based on the above information and instructions?",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"liquid"
+],
+"needs": [],
+"level": 1,
+"title": "How the Kailasa Temple was carved out of one rock",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/kailasa-temple-carved-from-one-rock.jpg"
+},
+{
+"id": "jack-opus56:kamino-product-reveal",
+"src": "jack-opus56",
+"slug": "kamino-product-reveal",
+"author": "Dupxyz",
+"post_url": "https://x.com/Dupxyz/status/2135148865623847023",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/kamino-product-reveal/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/kamino-product-reveal.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [
+"javascript"
+],
+"prompt": "ROLE:\nYou are a principal motion graphics director, WebGL shader architect, and senior fintech UI animator specializing in hyper-fluid 2D/2.5D product launch films with Apple-grade typographic pacing and sub-pixel optical alignment.\n\nOBJECTIVE:\nRender a 48-second, 60fps, 16:9 product reveal film in pure code (Canvas 2D + SVG + GSAP timeline orchestration, zero external assets, zero voiceover) driven by an upbeat, forward-momentum electronic instrumental score. Every camera move must bridge conceptual motion graphics directly into live product UI with zero hard cuts.\n\nVISUAL SYSTEM:\n→ Palette: deep obsidian navy (#050B18) transitioning into luminous cobalt gradients, crisp white typography, and translucent glassmorphism panels (backdrop-filter blur 24px, 1px inner specular highlight)\n→ Easing: custom spring physics and cubic-bezier(0.22, 1, 0.36, 1) on every text reveal, orbital node, and cursor micro-interaction\n→ Depth: layered Z-axis parallax with subtle particle luminescence and radial bloom on focal points\n\nSCENE ARCHITECTURE:\n→ 0:00–0:07 [OPENING HOOK]: Fade in particle-lit dark blue canvas. Reveal \"Opportunity favors a clear view\" with micro-tracking expansion. Draw an ascending bezier line chart that accelerates into a glowing cyan peak, trigger a 2-frame white exposure flash, and resolve into \"Here's yours.\"\n→ 0:08–0:10 [DASHBOARD REVEAL]: Morph the flash directly into a live portfolio interface ($72,120.10 portfolio value, ascending equity curve, docked USDC-to-SOL swap module on the right rail). Superimpose \"Discover, trade and utilize.\"\n→ 0:11–0:15 [ASSET UNIVERSE]: Rapid-fire kinetic counter accelerating to \"100+\" surrounded by orbiting asset typography (Gold, Crypto, Equities, NVIDIA, Apple, Commodities) circling \"real-world assets.\" Whip-pan into the Assets directory and animate a natural human-curve cursor hovering and clicking JLP.\n→ 0:16–0:21 [RWA ORBITAL]: Center a pill badge reading \"🏛 RWAs\" with concentric dotted orbital rings populated by nodes (Commodity trade, Home Loans, Credit, Reinsurance, Gold, Tokenized Stocks). Overlay \"Do more with your assets.\"\n→ 0:22–0:28 [STRATEGY EXECUTION]: Sweep \"Earn,\" \"Borrow,\" and \"Multiply\" icons along a dotted parabolic arch. Pop an \"Open position\" modal (980 ONyc deposit, USDG borrow), animate the cursor dragging the leverage slider smoothly to ~2x, and trigger the primary blue Confirm state.\n→ 0:29–0:36 [COMPLEXITY COMPRESSION]: Display \"What used to take four steps\" above four stacked glassmorphism cards (Deposit, Borrow, Swap, Deposit). Collapse all four cards along the Y-axis with magnetic snap physics into a single unified \"Multiply\" card as the headline swaps to \"Now takes one.\"\n→ 0:37–0:42 [ECOSYSTEM & ONBOARDING]: Montage through the Multiply analytics view (\"See it all\") with orbiting yield cards and asset pills (Crypto, Equities, RWAs, USD). Push the camera into a centered Sign In modal and animate the cursor clicking \"Connect Telegram.\"\n→ 0:43–0:48 [OUTRO]: Resolve on a clean blue gradient with \"The new Kamino is here.\" Fade to pure black and reveal the minimal white wordmark.\n\nCONSTRAINTS:\n→ Do NOT use stock templates, generic SaaS illustrations, or robotic linear cursor paths\n→ Every transition must feel like one continuous camera rig\n→ Make it look so good that people forget to ask whether an AI actually made it",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"data",
+"kinetic",
+"liquid",
+"morph",
+"particles",
+"pixel",
+"shader",
+"ui"
+],
+"needs": [
+"render"
+],
+"level": 2,
+"title": "A product reveal film for Kamino",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/kamino-product-reveal.jpg"
+},
+{
+"id": "jack-opus56:lanterns-on-a-night-sea",
+"src": "jack-opus56",
+"slug": "lanterns-on-a-night-sea",
+"author": "KITAcore1203",
+"post_url": "https://x.com/KITAcore1203/status/2135351326100074978",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/lanterns-on-a-night-sea/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/lanterns-on-a-night-sea.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "何ができるようになったのか1分の動画で見せて",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "2,600 lights on a night sea",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/lanterns-on-a-night-sea.jpg"
+},
+{
+"id": "jack-opus56:one-million-points",
+"src": "jack-opus56",
+"slug": "one-million-points",
+"author": "kuzeydurdenn",
+"post_url": "https://x.com/kuzeydurdenn/status/2135259405285220450",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/one-million-points/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/one-million-points.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "bana twitterda paylaşacağım viral olabilecek opus 5.6'nın yeteneklerini sonuna kadar kullanarak oluşturduğun bir video üret.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "One million points that keep changing places",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/one-million-points.jpg"
+},
+{
+"id": "jack-opus56:one-room-three-budgets",
+"src": "jack-opus56",
+"slug": "one-room-three-budgets",
+"author": "mika_systems",
+"post_url": "https://x.com/mika_systems/status/2135853064212918316",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/one-room-three-budgets/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/one-room-three-budgets.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "You're hired as my interior designer. Your fee is $0.\n\nYOUR FIRST DAY\n1. look at the photo of my room\n2. ask me for: the length of one wall, my budget, my country, a photo of a room I love\n3. wait for my answers\n\nYOUR JOB\nRedesign my room 3 times in Blender: on 10% of my budget, on the full budget, on 10x. Use Python and Cycles on my GPU. No Blender? Help me install it.\n\nYOU GET FIRED IF\n→ two rooms share a layout. new colors don't make a new room\n→ a price has no store link, or the total misses the budget by $1\n→ a chair faces the wall, or I can't walk past the sofa (80 cm)\n→ the sofa looks like plastic. fabric sinks, folds and stays matte\n→ the lamps are on at noon\n\nSHOW ME IN THIS ORDER\n1. a floor plan with sizes\n2. the shopping list with links and the total\n3. one small picture of each room\n4. full quality, only after my \"yes\"\n5. a slow camera walk through all 3. time one frame first and tell me how long it takes\n\nBEFORE EVERY PICTURE\nZoom in like a picky client. Find 5 things that look fake, fix them, then send it.\n\nYour first day starts now.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d"
+],
+"needs": [
+"assets",
+"blender",
+"python"
+],
+"level": 3,
+"title": "One room on three budgets",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/one-room-three-budgets.jpg"
+},
+{
+"id": "jack-opus56:one-take-marble-run",
+"src": "jack-opus56",
+"slug": "one-take-marble-run",
+"author": "Deepusleepy",
+"post_url": "https://x.com/Deepusleepy/status/2135393111736242627",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/one-take-marble-run/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/one-take-marble-run.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender",
+"python"
+],
+"prompt": "# One-take marble run\n\nMake a short Blender film that looks like live-action footage, then reveal how it was made with code. Anyone watching it should feel like it's a real footage to be curious to stop and watch it.\n\nI care about quality far more than speed or cost. Take the time you need.\n\n## The idea\n\nA glass marble rolls across a messy desk late at night, and the camera follows it in one continuous close-up, right down at its level. It races down an open book, along a ruler, around the rim of a mug, through a gap it shouldn't fit, and sets off small chain reactions on the way. Finally it clicks off the desk lamp and the room goes dark.\n\nMake it feel like a real marble run caught in one take.\n\n## Things worth getting right\n\n- **The physics must be believable at every moment.** The marble has to roll without sliding, at the correct rate for its size. It speeds up downhill, loses energy on every bounce, and moves at the speed a real marble would.\n- **Everything happens for a visible reason.** Each part of the course should be readable a moment before the marble reaches it, so people can predict it and still be surprised.\n- **Build tension in waves.** Quick runs, then a slow moment. At least once it must look like it has failed: the marble slows to a stop on an edge, wobbles, and just barely tips over.\n- **Camera movement.** It should feel like a skilled operator with a tiny probe lens: slightly late on turns, brushing past objects in the foreground, catching up, refocusing. It must never pass through anything or move in a perfectly smooth curve.\n- **Everything is seen up close.** Paper fibers, pencil shavings, dust, scuffed wood, ink on the ruler, dried coffee on the mug. Spend detail along the camera's path and nowhere else.\n- **The objects should be real desk things** doing jobs they weren't made for: books, rulers, binder clips, rubber bands, keys, playing cards, tape rolls, sticky notes falling like dominoes. It shouldn't look like a toy kit.\n- **The marble itself:** glass with a colored swirl, tiny chips and scratches, bending the desk behind it and throwing a small bright caustic. If clean glass costs too much render time, a polished steel ball is a strong alternative.\n\n## Hook and ending\n\nOpen with the marble already moving fast and close to the camera, or with a near miss. No slow establishing shot.\n\nThe lamp clicking off is the payoff, so plan the lighting around it. The lamp should be the main light source all the way through, so that losing it matters. What's left in the dark? Moonlight, a glowing laptop showing this scene's own code, the last sound of the marble rolling away? That laptop could be a natural way into the reveal. If the lamp can click back on and lead into the opening frame, the video loops perfectly.\n\nPrefer a real simulation for the marble and everything it hits, tuned section by section and joined where the marble's position, speed and spin all match. Physics engines get unstable with very small objects, so simulate at a larger scale and adjust gravity to keep the timing right. Nudging the result by hand is fine as long as nobody could tell.\n\n## You own the creative direction\n\nEverything above is a starting point. The core idea is fixed: one unbroken close-up shot follows a marble across a messy desk until it switches off the lamp. The rest (shots, timing, lighting, props, setting, ending, format, title) is yours to improve, and I want you to. If you find a stronger hook, a better twist or a more satisfying ending, use it and tell me why in a sentence.\n\nBefore you build anything, explore properly. Get several independent takes on the concept from subagents that haven't seen each other's ideas, each pushed in a different direction: the most believable version, the most surprising, the most satisfying to watch, the funniest. Compare how well each version opens without sound, builds to the ending, and holds up visually with the tools we have. Combine the best parts into one plan. Keep asking \"what would make this better?\" at every later stage too, not just at the start.\n\n## What makes it look real\n\nCG usually gives itself away through things being too clean, too sharp, too evenly lit and too smoothly animated. So work on these:\n\n- **Camera:** act like a person filmed it on a real camera or phone. Use a plausible lens, height and distance, natural depth of field, motion blur, slight handheld movement with weight behind it, and small focus and exposure corrections.\n- **Light:** one motivated main source, such as a window or lamp, with real falloff, contact shadows and bounce. Let highlights roll off instead of clipping.\n- **Surfaces:** nothing perfectly clean or uniform. Add fingerprints, dust, micro-scratches, worn and rounded edges, varied roughness, and subsurface scattering where light should pass through.\n- **Scale and weight:** the speed of movement, the size of droplets and the depth of field must all agree on how big things are. This is the most common giveaway in miniature scenes.\n- **Set dressing:** a lived-in place with a few specific, slightly imperfect objects. No real brands or logos, and no visible people or hands, because those break the illusion fastest.\n- **Finish:** a restrained grade, light grain, subtle lens softness. These should support good renders, not cover for weak ones.\n\n## Sound\n\nSound does a large share of the work of making this believable, so treat it as part of the piece. Synthesize it in code or use audio whose license clearly allows this use, and sync it to what happens on screen. This one depends on it. Record every collision from the simulation, with its time, force and material, and generate the sound from that: glass on wood, paper, metal and ceramic, plus a continuous rolling sound that changes with speed and surface. No music, just the room and the marble, then the lamp click and silence. The video must still work on mute.\n\n## The reveal\n\nFinish with roughly two seconds showing how it was made: the same shot stripped to wireframe or bare geometry, with some of the real code. Keep the reveal brief. If there's a clearer way to show how the scene was built, use it. Never present the clip as genuine footage.\n\n## Using subagents\n\nUse as many Sonnet 5.6 and Opus 5.6 subagents as the work needs. Opus suits creative direction, hard simulation and shading problems, and critique. Sonnet suits well-defined pieces such as a single prop, a material, a sound or a script. Give each one the full context for its piece, since it won't know anything you don't tell it. You stay responsible for the whole: one consistent look, one scale, one light setup. Review what comes back instead of assuming it works.\n\nThe machine is shared, so subagents can think and write code in parallel, but run heavy renders one at a time.\n\n## How to get to high quality\n\nWork from cheap to expensive, and don't move on while something basic is wrong:\n\n1. **Rough animated preview** of the whole video in plain grey. Fix timing, camera and story here, where changes cost almost nothing.\n2. **Still frames at final quality** for the key moments, including the opening frame and the hardest shot. Iterate on these until they hold up at full size.\n3. **Short motion tests at final quality** of the riskiest seconds. Good stills can still flicker, slide or move wrongly.\n4. **Full render**, then edit, sound and grade.\n\nAt each stage, look at the actual images yourself, at full size and zoomed in. Look at runs of consecutive frames as well, because motion problems don't show in a single still. Then show the frames to a fresh subagent that hasn't been told how they were made, and ask: \"Is this a photo, AI-generated or CG? What gives it away?\" Fix the biggest giveaway and repeat with a new reviewer each time. Stop when the reviewers can only find small things, not when you've done a set number of rounds.\n\nIf a shot isn't working after real effort, redesign it so its weakness is out of frame, out of focus or gone. A simpler shot that looks completely real beats an ambitious one that looks like CG.\n\n## Technical notes\n\nI tested these in a cloud container with 4 CPU cores, 15 GB of memory and no graphics card. Check what your own machine has before you plan.\n\n- `pip install bpy` gave a working Blender 5.3.1 on Python 3.13. Cycles, denoising, the Ocean modifier (including foam) and rigid body physics all ran. The build includes fluid simulation, but I haven't tested it.\n- Workbench, the quick preview renderer, worked after `apt-get install libegl1 libgl1-mesa-dri libgles2`. EEVEE didn't finish one small frame in 45 seconds, so use Workbench or low-sample Cycles for previews.\n- **Render time is the main limit.** A very simple glass scene took about 10 seconds at 540x540 with 64 samples. At 1080x1350 that would be roughly 50 seconds, and a real scene will be several times slower. Time a real frame early, multiply by the frame count, and design to that budget. Volumes such as smoke and steam, glass and liquids cost the most, so consider rendering them separately and compositing.\n- Render to numbered image files, skip any that already exist, and run in the background in chunks that each finish in under 90 minutes. Long commands get cut off, and this way nothing is lost.\n- Cache simulations to disk and fix the random seeds so results are repeatable.\n- Poly Haven and ambientCG have free CC0 textures and lighting that would help realism, but both were blocked by my network settings. If you want them, request access once, early on. If you don't get it, make the materials procedurally and carry on.\n- At 24 fps, 18 seconds is 432 frames, and at 2 minutes a frame that's over 14 hours. Plan the length, the glass and the sample count around that, and cut any section of the course that isn't earning its time.\n\n## Deliverables\n\n- **Final video:** MP4, H.264, yuv420p, AAC audio, at least 1080 pixels wide. I suggest 4:5 vertical (1080x1350) and about 14 to 20 seconds, including the reveal. Change either if you have a good reason.\n- **A version without the reveal.**\n- **A cover image.** Do not publish anything.\n- **The source code** and one command that rebuilds the video.\n\nSend me the rough preview and the key still frames as soon as each is ready, but don't wait for my approval. Keep going, and I'll jump in if I want something changed. Save finished work somewhere I can download it as you go, because the machine may be wiped when it goes idle.\n\nBefore you call it done, watch the final file from start to finish by pulling frames from the finished MP4, and check the sound lines up. Then tell me honestly what looks great, what is still the weakest part, and what you'd do with more time.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"liquid",
+"paint",
+"particles",
+"pixel",
+"shader"
+],
+"needs": [
+"blender",
+"python",
+"render"
+],
+"level": 3,
+"title": "A marble run across a messy desk",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/one-take-marble-run.jpg"
+},
+{
+"id": "jack-opus56:opentweet-showreel",
+"src": "jack-opus56",
+"slug": "opentweet-showreel",
+"author": "brankopetric00",
+"post_url": "https://x.com/brankopetric00/status/2135137979190346101",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/opentweet-showreel/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/opentweet-showreel.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "make a dynamic 15-second motion graphics video for opentweet that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"reel"
+],
+"needs": [],
+"level": 1,
+"title": "A 15-second showreel for OpenTweet",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/opentweet-showreel.jpg"
+},
+{
+"id": "jack-opus56:opus-5-6-in-98-seconds",
+"src": "jack-opus56",
+"slug": "opus-5-6-in-98-seconds",
+"author": "Pluvio9yte",
+"post_url": "https://x.com/Pluvio9yte/status/2135222213804806656",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/opus-5-6-in-98-seconds/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/opus-5-6-in-98-seconds.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "发挥你的全部能力，制作一个介绍Opus5.6的视频，尽情展示",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "Opus 5.6 in 98 seconds",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/opus-5-6-in-98-seconds.jpg"
+},
+{
+"id": "jack-opus56:opus-5-6-introduces-itself",
+"src": "jack-opus56",
+"slug": "opus-5-6-introduces-itself",
+"author": "_Ayoussef2",
+"post_url": "https://x.com/_Ayoussef2/status/2135129505328923006",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/opus-5-6-introduces-itself/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/opus-5-6-introduces-itself.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "Make a trailer to introduce yourself. Do whatever you want, go all out. Don't ask me anything. I just want to be shocked by the result.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"reel"
+],
+"needs": [],
+"level": 1,
+"title": "Opus 5.6 makes its own trailer",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/opus-5-6-introduces-itself.jpg"
+},
+{
+"id": "jack-opus56:pelican-as-far-as-it-can-go",
+"src": "jack-opus56",
+"slug": "pelican-as-far-as-it-can-go",
+"author": "alexboge",
+"post_url": "https://x.com/alexboge/status/2135183539247419886",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/pelican-as-far-as-it-can-go/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/pelican-as-far-as-it-can-go.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "A pelican on a bicycle, taken as far as it goes",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/pelican-as-far-as-it-can-go.jpg"
+},
+{
+"id": "jack-opus56:pelican-to-the-end-of-the-universe",
+"src": "jack-opus56",
+"slug": "pelican-to-the-end-of-the-universe",
+"author": "hashir",
+"post_url": "https://x.com/hashir/status/2135165504021279203",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/pelican-to-the-end-of-the-universe/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/pelican-to-the-end-of-the-universe.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender",
+"python",
+"threejs"
+],
+"prompt": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d"
+],
+"needs": [],
+"level": 1,
+"title": "A pelican rides to the end of the universe"
+},
+{
+"id": "jack-opus56:pushrank-v3-launch",
+"src": "jack-opus56",
+"slug": "pushrank-v3-launch",
+"author": "ArbieuLucien",
+"post_url": "https://x.com/ArbieuLucien/status/2135132150060204349",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/pushrank-v3-launch/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/pushrank-v3-launch.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "lien du tweet de claude + télécharge cette vidéo fait moi un lookalike pour pushrank",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"ui"
+],
+"needs": [],
+"level": 1,
+"title": "A 13-second launch film for Pushrank",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/pushrank-v3-launch.jpg"
+},
+{
+"id": "jack-opus56:quiere-bolsa",
+"src": "jack-opus56",
+"slug": "quiere-bolsa",
+"author": "XMihura",
+"post_url": "https://x.com/XMihura/status/2135286623696744912",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/quiere-bolsa/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/quiere-bolsa.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "Opus 5.6, quiero que crees un corto de animado de cómo ligué con mi vecina que trabaja en el Mercadona. Sé extremadamente gracioso. Haz que sea una obra maestra cinematográfica, inspírate en el estilo de Wes Anderson. Puedes usar voces de ElevenLabs si quieres.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [
+"genaudio"
+],
+"level": 4,
+"title": "Do you want a bag? A supermarket romance",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/quiere-bolsa.jpg"
+},
+{
+"id": "jack-opus56:quoridor-in-one-minute",
+"src": "jack-opus56",
+"slug": "quoridor-in-one-minute",
+"author": "see_know",
+"post_url": "https://x.com/see_know/status/2135282232986423802",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/quoridor-in-one-minute/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/quoridor-in-one-minute.md",
+"model": "Opus 5.6",
+"category": "explainer",
+"tech": [],
+"prompt": "簡単なボードゲームの紹介動画を作って",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "Quoridor in one minute",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/quoridor-in-one-minute.jpg"
+},
+{
+"id": "jack-opus56:rainy-night-race-broadcast",
+"src": "jack-opus56",
+"slug": "rainy-night-race-broadcast",
+"author": "alexalbert__",
+"post_url": "https://x.com/alexalbert__/status/2135115179168072052",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/rainy-night-race-broadcast/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/rainy-night-race-broadcast.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "A last lap in the rain, shot like live TV",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/rainy-night-race-broadcast.jpg"
+},
+{
+"id": "jack-opus56:samurai-village-two-prompts",
+"src": "jack-opus56",
+"slug": "samurai-village-two-prompts",
+"author": "semichenkko",
+"post_url": "https://x.com/semichenkko/status/2135860304667930762",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/samurai-village-two-prompts/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/samurai-village-two-prompts.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "Connect Blender via MCP and transform this scene into an ultra-realistic AAA third-person samurai game inspired by Ghost of Tsushima.\n\nPrioritize visual fidelity. Replace primitive geometry with detailed assets, use 4K–8K scanned PBR materials from Poly Haven, micro-displacement, ambient occlusion, edge wear, surface imperfections, layered dirt, moss and physically accurate wet reflections.\n\nBuild a deserted feudal Japanese village with weathered timber, dense vegetation, stone pathways, torii gates and warm paper lanterns. Add volumetric fog, dynamic rain, puddle ripples, wind-reactive foliage and falling maple leaves.\n\nUse a highly detailed rigged samurai, realistic cloth simulation, natural locomotion and foot IK. Implement a smooth 35mm over-the-shoulder gameplay camera with subtle inertia.\n\nCycles, 256 samples, adaptive sampling, OIDN, AgX, cinematic color grading, indirect lighting, contact shadows, subtle motion blur, 1440p, 60 FPS.\n\nRender test frames, critique every unrealistic detail and iteratively refine the scene. Eliminate flat lighting, repetitive textures, plastic materials and procedural-looking geometry.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"game",
+"liquid",
+"paint"
+],
+"needs": [
+"blender",
+"render"
+],
+"level": 3,
+"title": "A samurai village, before and after the rewrite",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/samurai-village-two-prompts.jpg"
+},
+{
+"id": "jack-opus56:sfo-airport-stands-up",
+"src": "jack-opus56",
+"slug": "sfo-airport-stands-up",
+"author": "simonw",
+"post_url": "https://x.com/simonw/status/2135105357316071447",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/sfo-airport-stands-up/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/sfo-airport-stands-up.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"threejs"
+],
+"prompt": "Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"data",
+"liquid"
+],
+"needs": [],
+"level": 1,
+"title": "San Francisco airport stands up and walks",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/sfo-airport-stands-up.jpg"
+},
+{
+"id": "jack-opus56:skiing-in-first-person",
+"src": "jack-opus56",
+"slug": "skiing-in-first-person",
+"author": "oguzhankocakli",
+"post_url": "https://x.com/oguzhankocakli/status/2135261801042649274",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/skiing-in-first-person/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/skiing-in-first-person.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender"
+],
+"prompt": "Blendar kullanarak 1 dakikalık şık bir kayak animasyonu yap 3d ve gerçekçi olsun bir kayak pistinden aşağı doğru kayan birinin gözünden o kayak pistini gördüğümüz bir POV moment videosu yaratmanı istiyorum.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d"
+],
+"needs": [],
+"level": 1,
+"title": "Down the piste in first person",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/skiing-in-first-person.jpg"
+},
+{
+"id": "jack-opus56:smaller-than-an-ant",
+"src": "jack-opus56",
+"slug": "smaller-than-an-ant",
+"author": "bedrixbt",
+"post_url": "https://x.com/bedrixbt/status/2135301653725401540",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/smaller-than-an-ant/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/smaller-than-an-ant.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "bana insanların evrene kıyasla ne kadar küçük ve önemsiz olduğunu anlattığın 25 saniyelik viral olma potansiyelli bir video hazırla.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "Smaller than an ant",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/smaller-than-an-ant.jpg"
+},
+{
+"id": "jack-opus56:snow-globe-creature",
+"src": "jack-opus56",
+"slug": "snow-globe-creature",
+"author": "anstapnever",
+"post_url": "https://x.com/anstapnever/status/2135410465815863417",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/snow-globe-creature/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/snow-globe-creature.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"blender",
+"python"
+],
+"prompt": "Make a 30-second animated story film, **SNOW GLOBE**, entirely in code. Blender Cycles for the picture, Python for the\nanimation, the music and every sound. No video model, no image model, no audio samples. There is no text in the frame, no\nvoice and no logo. A child must understand the story with the sound off.\n\nWork on your own from start to finish. Make every creative decision yourself, look at your own frames, fix what is weak, then\nrender the final film and check it.\n\n## WHAT TO DELIVER\n\n1. **snow-globe.mp4**: 1920x1080, 24 fps, 30.0 s = 720 frames, H.264, yuv420p, BT.709, AAC 48 kHz.\n2. **The source**: one command builds the soundtrack, the frames and the MP4.\n3. All rendered frames stay on disk, so a fix never means rendering the whole film again.\n\n## THE STORY\n\nOne hero, one wish, two failures, one decision, one reward, one twist.\n\nA tiny furry creature lives inside a snow globe on a desk by an open window. Outside, real snow is falling. Inside, there is\nnone. He wants to touch it. He runs at the glass and bounces off. He runs again: the globe jumps off its stand, but it stops.\nHe shakes himself, gets angry, and runs for the third time. The globe rolls down the whole desk, out of the window, and drops\ninto a deep snowdrift. Silence. He pops out of the snow, and the first real snowflake of his life melts on his nose. He climbs\na hill and sees a snowy town full of lights. Then the sky fades away. Behind the town there is a giant face pressed to the\nglass, and it is his own. The whole town stands inside a bigger snow globe on the same desk. He waves. The giant waves back.\n\n## THE HERO\n\n- 3 cm tall in the story. A round head bigger than the body, two short legs, two arms, a small tail.\n- Honey-yellow fur with a cream muzzle and belly, orange cheeks. Real hair curves, about 240,000 of them, with clumps, a\n  little tuft on top and short hair around the eyes.\n- Big glossy black eyes with white highlights, a small nose, thin brows. Red earmuffs, red mittens, a knitted red scarf with one long end.\n- He acts with the whole body: squash and stretch, lean, brows, eye direction, blinks, mouth shapes (flat, o, smile, open).\n  Every move has a small wind-up before it and a settle after it.\n- Keep strong red and yellow away from the background right behind him.\n\n## THE SHOTS\n\n| time | shot |\n|---|---|\n| 0.0 - 4.0 | **The face.** Close on him, palms and nose against the glass, looking at the snow. Frame 0 works as a poster. The camera flies back out of the open window: a tiny globe on a big desk, a warm room with a fireplace, snow in front of the lens. |\n| 4.0 - 8.2 | **Two tries.** Side view of the globe. He backs up, runs, hits the glass at 5.25, lands on his bottom and shakes his head. He gets up angrier. The second hit at 7.05 throws the globe off its stand. It lands on the desk at 7.32, rolls a little, and stops at 8.0. |\n| 8.2 - 9.4 | **The decision.** Closer. He shakes the snow off, his brows go down, he leans forward. |\n| 9.4 - 12.6 | **The run.** He runs inside the ball like a hamster in a wheel. The camera tracks along the desk past wool, a mug, books and pine cones. The ball hops over a pencil at 11.33 and leaves the window sill at 12.3 in a burst of snow. |\n| 12.6 - 15.2 | **The fall.** Low angle at the wall of the house, icicles, ivy, a lantern. The globe falls past the camera and lands in the drift at 14.25. A big soft cloud of snow, then almost nothing moves. |\n| 15.2 - 19.7 | **The first snowflake.** Blue evening, a smooth bump in the snow, the broken globe out of focus behind it. He pops out at 15.95 and shakes his head. One big snowflake comes down and lands on his nose at 17.5. He goes cross-eyed. It melts at 18.3. Pure joy. |\n| 19.7 - 30.0 | **The town and the twist, one take, no cut.** He takes three steps to the top of the hill. The town opens below him. From 22.0 to 23.5 the sky turns transparent and his own giant face stands behind it. The small one waves at 24.05, the giant waves back at 25.2. The camera flies back through the glass and stops at 28.5: a snow globe with a town inside, on a desk, and the giant hero behind it. Hold. |\n\nThe last picture must be good enough for a wallpaper.\n\n## THE WORLD\n\nEvery place has three sizes of detail: big shapes, things, and wear on the things. Bevel every edge. No bare primitives, no plain\nwalls, no grid of copies.\n\n- **The room.** A wooden desk by a sash window. On it: books, a mug, wool with needles, pine cones, candles, peeled\n  tangerines, a gift, a clock, a pencil. Behind it: a fireplace with real light, a bookcase, an armchair, a lamp, a Christmas\n  tree, string lights. Frost on the upper panes, snow on the sill, icicles outside.\n- **The globe.** Real glass with thickness, a turned wooden stand, a snowy ground, a few pines, a small house with lit windows, a lamp post.\n- **The town.** About 40 houses in ten different designs with crooked roofs, timber, balconies and dormers, a church with a clock,\n  a square with a Christmas tree and market stalls, a frozen river with a bridge, lanterns, chimney smoke, hills of firs, layers of mountains.\n  Houses never overlap each other, the streets or the river.\n\n## LIGHT AND COLOUR\n\nBlue hour outside against warm honey light inside. That contrast tells the story: warm is home, blue is the wish. It should look\nlike a frame from an animated feature: rich, clean and readable, soft but never muddy, never dark.\n\n- Three lights on the hero in every shot: a key, a rim that cuts him off the background, a soft fill. Check that his face is\n  always the first thing you see.\n- Shallow depth of field in the close shots. The face stays sharp.\n- AgX view transform. Glow only on lights that are both hot and warm. A light vignette. Fine dither, so the sky has no bands.\n\n## THE ONE TECHNICAL IDEA\n\nThe ending is one real take, not a trick with two videos.\n\n- The town set is a round piece of land inside a glass sphere 48 units in radius. The room is the same room model as in the first\n  shot, scaled up until its small globe is exactly as big as that sphere.\n- The sky dome fades from solid to transparent. The room has been standing behind it all the time.\n- The camera distance grows on a logarithmic scale, from 1.3 to 222 units, so the pull-back feels even from a hero 3 cm tall\n  to a whole desk.\n- Light the two worlds separately with light linking. If the room suddenly throws a shadow on the town, the picture jumps.\n\n## HOW TO BUILD IT\n\n- **One clock.** One file, `act.py`, holds the shots, every story moment, the path of the ball and the camera. The animation, the\n  sound and the checks all read this file.\n- **Everything is a pure function of time.** No simulation, no hidden state. Any frame can be rendered alone, in any order.\n- **One Blender process per shot.** Build the scene, bake a linear key on every frame, render only the frames that are missing.\n  Bake each shot on its own, so motion blur never mixes two shots at a cut.\n- **The ball rolls, it does not slide.** Rotation = distance / radius. The ground inside stays level and only rocks a little.\n- **Snow is a point cloud** that is computed again for every frame. Dead particles are removed, not shrunk. Falling snow never\n  covers the hero's face. The big burst at the end of the fall is about 86,000 points.\n- **Stand-ins first.** Put a rough stand-in into every scene at the very start, so the room, the town and the hero can be built at the same time.\n- If you can run agents, split the work by file: hero and acting, room, town, sound, direction.\n\n## SOUND\n\nAll synthesized with numpy, no samples. About -15.5 LUFS, true peak under -1.5 dBTP.\n\n- One simple tune in D major. It starts as a music box inside the globe and ends as a full orchestra with a choir over the town.\n- Inside the globe everything sounds small and closed. When he comes out, the sound opens.\n- Every step, bump, roll, landing and snow crunch sits on its picture frame.\n- The sound starts on frame 0. Right after the fall there is real silence. The snowflake gets one tiny bell.\n\n## RULES\n\n- Read the whole story with the sound off. If one moment is not clear, change the acting, not the sound.\n- Nothing goes through anything else. Before the final render, test the hero against the glass, the trees and the house on every\n  frame with BVH trees, and the rolling ball against everything on the desk.\n- Look at your own frames all the time, as small contact sheets, then at full size.\n- Draft the whole film first at 960x540, every second frame. Fix the story and the timing there.\n- Render the final from coarse to fine: every 16th frame of a shot first, then the ones between. You see a mistake in the first\n  minutes, not after an hour.\n- Final quality: 1920x1080, 96 samples with a noise threshold of .02 (64 and .03 for the last shot), OpenImageDenoise with albedo and normal, motion blur 0.5.\n- Only one render at a time on the GPU. If Blender crashes, start it again and go on from the missing frames.\n- Check the finished file with numbers: 720 frames, 30.0 s, no black or frozen frames, no brightness jumps except at cuts, loudness,\n  and every sound on its frame. Say honestly what you could not check.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"audio",
+"cosmic",
+"liquid",
+"paint",
+"particles",
+"shader"
+],
+"needs": [
+"blender",
+"python",
+"render"
+],
+"level": 3,
+"title": "The snow globe creature who wanted real snow",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/snow-globe-creature.jpg"
+},
+{
+"id": "jack-opus56:soft-serve-physics",
+"src": "jack-opus56",
+"slug": "soft-serve-physics",
+"author": "spade3yasu",
+"post_url": "https://x.com/spade3yasu/status/2135211645937000746",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/soft-serve-physics/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/soft-serve-physics.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"threejs"
+],
+"prompt": "opus5.6が解禁されたので、あなたの持てる力を全て注ぎ込んでこのリポジトリのソフトクリームの滑らかさや弾力、とろけ具合、そしてなにより美味しそうで完璧な物理挙動になるように改善して。",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"liquid"
+],
+"needs": [],
+"level": 1,
+"title": "Soft serve that melts the way it should",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/soft-serve-physics.jpg"
+},
+{
+"id": "jack-opus56:still-life-escapes-its-frame",
+"src": "jack-opus56",
+"slug": "still-life-escapes-its-frame",
+"author": "seeconvm",
+"post_url": "https://x.com/seeconvm/status/2135344646582686102",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/still-life-escapes-its-frame/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/still-life-escapes-its-frame.md",
+"model": "Opus 5.6",
+"category": "3d",
+"tech": [
+"threejs"
+],
+"prompt": "Make an 18-second film, **STILL LIFE**, entirely in code. three.js in the browser, every frame rendered by code, every sound\nsynthesized. No video model, no image model, no downloaded assets, no audio samples. It is a seamless loop, it has no\ndialogue, and it must read without sound, on a phone, on the first watch.\n\nPeople should say \"wow, that scene\" and \"wow, that transition\". Judge every decision by that.\n\n## WHAT TO DELIVER\n\n1. **still-life.mp4**: 1920x1080, 24 fps, 18.0 s = 432 frames, H.264 High, yuv420p, BT.709, AAC 48 kHz.\n2. **One offline HTML file** that plays the film live in WebGL2, with the soundtrack inside.\n3. **A clean repo**: `index.html` (live page), `src/`, `tools/` (stills, resumable render, soundtrack, encode, player), three.js\n   r160 vendored with no CDN, `npm run build`.\n\n## THE STORY\n\nA grand museum at night. Clawd is the sitter of an old oil portrait, and he is hungry. Three frames down the wall hangs a\nstill life with a pile of oranges. He climbs out of his canvas, crosses a woodblock wave and a gold mosaic, turning into\neach medium as he goes, and steals one orange. A silver goblet falls out of the painting onto the real floor. CLANG. A\nguard's torch swings in. He races back and freezes, noble as ever. But he is still a mosaic. The beam drifts off, he shakes\nhimself back into oil, the beam snaps back: a perfect portrait, cheeks stuffed, a leaf in his mouth, an orange behind his\nback. The guard leaves. One bite. All the other portraits are staring at him. Gulp. The belly growls again, and that is\nframe 0.\n\n| time | shot |\n|---|---|\n| 0.0 - 2.2 | His portrait. The belly growls, his eyes slide right. The canvas bulges and a nub of wet paint pushes out toward the lens. |\n| 2.2 - 3.8 | The moonlit gallery, wide. He climbs over the gilt frame, right above a sign: PLEASE DO NOT TOUCH THE PAINTINGS. He hops along the wall. |\n| 3.8 - 5.4 | He surfs the great wave as a woodblock print. The wave breaks out of its own frame. |\n| 5.4 - 6.9 | He tiptoes across the gold garden as a mosaic. A ring of gold runs away from every landing. |\n| 6.9 - 9.4 | The still life. He tugs THE orange out of the pile. The pile trembles, another orange rolls away and bumps the goblet. It tips. |\n| 9.4 - 10.4 | The goblet falls out of the painting and turns into real silver. The camera falls with it. CLANG. Dust, rattling frames, a torch. |\n| 10.4 - 12.0 | One unbroken whip-pan back along the wall. He changes medium in every frame, with a comet tail of paint, tiles, spray and leaves. |\n| 12.0 - 13.4 | The beam lands on his portrait. He stands perfectly still. He is still a mosaic. The beam drifts off. |\n| 13.4 - 15.2 | The tiles burst off him, strokes of oil spiral back in, the beam snaps back: the noble pose with stuffed cheeks. |\n| 15.2 - 18.0 | Dark. Relief. One happy bite. Pull back: the whole wall of portraits is looking at him. Gulp. They look away. Growl. |\n\n## CLAWD\n\nA small creature made of one wide rounded block that is his head and body in one, terracotta `#D97757`. Two big glossy black\neyes with white highlights, a small mouth, two round nubs for arms, four short legs. He acts with the face, squash and\nstretch, leans and nubs. One rig, one performance, five looks: oil, woodblock print, mosaic, golden-age oil, and real wet\npaint when he is out in the hall. He is recognisable in every one. In his portrait he wears a lace ruff and a chain of\noffice, and both stay behind in the painting when he climbs out.\n\n## THE ONE TECHNICAL IDEA\n\n- The gallery wall is the plane z = 0. The hall is z > 0. The painted worlds are z < 0. Same units everywhere.\n- Every painted world is a real 3D set. It is seen from a fixed eye in front of the picture, with a frustum fitted exactly to\n  the canvas, and rendered into textures: colour, and relief with roughness.\n- The museum puts those textures on a physical canvas in a carved frame, lit by the museum's own light and the torch.\n- Because both projections agree at z = 0, a character crosses the canvas without a jump. The part behind the wall is painted,\n  the part in front is solid.\n- The film camera never leaves the hall. A \"painting shot\" is the camera close to a real, textured canvas.\n\n## THE MEDIA\n\nPaint must look like paint. Build each medium the way it is really made, not as a filter.\n\n- **Oil.** Thousands of bent, bristled strokes in layers, from broad underpainting to dabs of light, with a height field, so\n  the ridges catch the raking light. Craquelure, linen weave, uneven varnish.\n- **Woodblock print.** Draw ink coverage on separate blocks, then print them: wood grain, slight misregistration, uneven\n  hand-rubbed density, a pressed-in edge, washi paper.\n- **Mosaic.** Real cut stones laid in rows that follow every outline. Each has its own chips, tilt, colour and roughness, gold\n  leaf included. Every stone is geometry, so it can move.\n- **Silver, gilt, velvet, parquet, damask.** Every surface has normal, roughness, colour variation and wear. No bare primitive,\n  no plastic, no empty corner.\n\nAll paintings are our own compositions, not copies of real works. The rest of the wall is filled with smaller portraits of\nClawd's relatives in many styles, and they are alive: they gasp at the clang, look away from the torch and stare at the end.\n\n## THE WOW RULE\n\nSomething physical crosses the canvas in every transition. No cuts between paintings, no fades.\n\n- **He comes out.** The painted skin of the canvas swells like latex, opens at the tip and slides back over the nub. Strands of\n  wet paint with beads hang on and snap one by one.\n- **The wave spills.** Printed foam claws and sheets of ink-blue water pour over the gilt into the hall, still with key lines.\n- **Turned to stone.** The drops around him harden into tiles in mid-air and click onto his body as he lands.\n- **Back to paint.** The tiles fall off like a dropped tray and turn into brush strokes that wrap him.\n- **The fall.** The painted goblet becomes real silver exactly at the plane of the canvas.\n- **The burst.** The mosaic explodes off him, hangs for a moment in the dark, and strokes of oil spiral in to rebuild him.\n\nWhatever flies, keep his face clear.\n\n## LIGHT AND CAMERA\n\nNight, but never murky: warm picture lamps on every painting, blue moonlight through a skylight and a tree, a hard warm torch\ndisc with visible air. Rich old-master colour: vermilion, ultramarine, lead-tin yellow, viridian, umber, gold. Average\nbrightness around 85 to 115 out of 255 in the paintings, 65 to 80 in the night wides, almost nothing clipped.\n\nOne camera spline for the whole film. Render each frame as 18 to 28 exposures inside the shutter, every one with its own lens point,\nlight point and pixel offset, so motion blur, depth of field, soft shadows and antialiasing are one honest average. In fast\nmoves lock the camera to Clawd: he stays sharp, the wall streaks.\n\n## SOUND\n\nAll synthesized, no samples, -14 LUFS, and the loop closes without a click. One sneaky theme, re-orchestrated for every\npainting: harpsichord at home, pizzicato in the hall, koto and taiko in the wave, glass bells in the mosaic, a lute in the still\nlife. A tremolo rises and its last chord never comes. The goblet lands instead.\n\n## RULES\n\n- Everything is a pure function of time. No `Math.random`, no `Date`, no carried state. Any frame can be rendered alone, in any order.\n- Static brush strokes stay anchored. Moving things may repaint on twos. No popping, no jitter, no floating contacts.\n- The only text in the frame: the museum sign and small engraved brass plaques.\n- Look at your own frames often, as small contact sheets. Iterate until a still would stop someone's thumb.\n- If you can run agents, split the work by department and by file, so that nobody edits the same file: museum (hall, light,\n  camera), mascot, oils, prints, transitions, sound. Share one timeline file as the single source of truth for shots and beats.\n- Check the final file with numbers: length, frame count, jumps between frames, the join of the loop, brightness and loudness.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"3d",
+"audio",
+"cosmic",
+"liquid",
+"morph",
+"paint",
+"particles",
+"pixel"
+],
+"needs": [
+"node",
+"render"
+],
+"level": 2,
+"title": "Still Life: a portrait climbs out of its frame",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/still-life-escapes-its-frame.jpg"
+},
+{
+"id": "jack-opus56:the-orchard-of-moons",
+"src": "jack-opus56",
+"slug": "the-orchard-of-moons",
+"author": "pradeepXkapoor",
+"post_url": "https://x.com/pradeepXkapoor/status/2136258125313548640",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/the-orchard-of-moons/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/the-orchard-of-moons.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "You are the director, animator and sound designer of one short film. Make it entirely in code, with surreal visuals and vivid colours, absolutely detailed and event rich. S tier only.\n\nFILM: \"THE ORCHARD OF MOONS\" (about 26 s, 1080p, 60 fps, with sound)\n\nPremise: an old gardener with a long white beard, a huge plum-coloured pointed hat and a squeaking wooden wheelbarrow harvests ripe moons from a terraced orchard at night. Each moon is a glowing fruit with craters and phases: slivers are unripe, full ones drop.\n\nPalette: violet and ultramarine night, crimson, coral and hot-pink foliage (red-leaved trees, not green), pale gold moonlight as the only strong light, mint fireflies as a tiny counterpoint. Trees and grass must be lit by the moons themselves, with light that moves when a moon moves. Rich, never murky: the darkest area is a saturated violet.\n\nWorld: curved stone terraces, ladders, crates of crescents packed in straw, a scarecrow wearing stars, mushrooms, snail with a tiny lantern, moths, hedgehogs, a small stream in which the reflected moons are of a different phase, spider webs with dew, a cottage with a round window, fallen crimson leaves that stir as things pass.\n\nSuggested chain of events (improve it, keep cause and effect): blurred crimson leaves part; the gardener trundles in, wheel wobbling; taps a trunk, listens, a full moon drops and he catches it with weight and staggers; it lights his face and beard; the barrow is overloaded, one moon rolls away down the terraces, bouncing, lighting each terrace as it passes, waking flowers that open and rabbits that give chase; it splashes into the pond, and the pond's own reflection climbs out as a second moon; tides start: with so many moons loose, everything light begins to float (leaves, crates, rabbits, the stream rising in ribbons, the gardener's beard and hat); THE TURN: the hill itself stirs and is a gigantic sleeping moon-rabbit or hare whose crimson fur was the orchard's grass; it lifts its head, ears unfolding out of the terraces with trees still on them, takes the largest moon gently and sets it in the empty sky, where it swells and floods the entire valley with gold; everything settles softly down; the gardener picks up one small crescent sapling and plants it; last beat rhymes with the opening.\n\nCamera: patient tracking, then a chase that flows downhill with the rolling moon in one unbroken move, then the rise.\n\nStyle\n- A hand-painted miniature world: high three-quarter camera, long lens, soft foreground objects drifting past close to the lens while the traveller stays pin sharp.\n- Paint, not plastic. Visible brush strokes that stay fixed to each surface. Shade is a colour, never grey or black. Light is warm. Two clear families: lit and shade.\n- One small traveller whose clothing is the strongest accent in the frame.\n- Layered life: at any moment five or more things are alive at different scales and speeds.\n\nQuality bar\n1. Any paused frame is a poster: clear focal point, three depth layers, big shapes that read at thumbnail size, a limited palette with one accent. No empty areas or bare planes.\n2. Detail at three scales wherever the lens is sharp: silhouette, form, and small touches such as stitching, moss, ropes and chipped paint.\n3. Something new begins every two or three seconds, each thing caused by the one before, growing to one jaw-dropping turn at about two thirds.\n4. Surreal but physical: the impossible obeys weight, contact, splash and shadow.\n5. Motion flows: actions overlap and carry their speed through. The camera never stops dead or jerks. Feet do not slide.\n6. Real acting: the traveller notices, hesitates, reaches, stumbles and looks up. The face is mostly hidden, so the body does the work.\n7. Sound made for the picture: ambience, a sound for every visible event, and a small tender score that lifts at the turn.\n\nHow to work\n1. Write a brief plan: timeline with exact times, camera path, palette hexes, at least 8 hidden details. Keep the event times in one place, used by both picture and sound. Prove the moonlight look first (moving point lights, glowing moon with painted craters, coloured shade) in a still.\n2. Block everything roughly and check the whole timeline as a contact sheet and a preview before detailing. Fix story, scale and camera now.\n3. Detail, light and animate in passes. After each pass look at full-size frames as well as sheets, and at closely spaced frames (0.1 s apart) of every important action. Judge harshly against the bar: name the three weakest things in the film and fix them. Do at least five such rounds. Do not settle for the first version that works.\n4. Create the score and sound effects; check peaks, clicks and sync numerically.\n5. Render the final film with sound, then check the final file itself, including sections at full size. If anything falls below the bar, fix it and render again.\n\nReport back: the length, the event timeline, the hidden details, and honestly what is still weakest.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"audio",
+"cosmic",
+"paint",
+"shader"
+],
+"needs": [
+"render"
+],
+"level": 2,
+"title": "The Orchard of Moons",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/the-orchard-of-moons.jpg"
+},
+{
+"id": "jack-opus56:toy-lathe-for-children",
+"src": "jack-opus56",
+"slug": "toy-lathe-for-children",
+"author": "sibucho_labo",
+"post_url": "https://x.com/sibucho_labo/status/2135304335856644452",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/toy-lathe-for-children/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/toy-lathe-for-children.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "子供向けの旋盤を設計して",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "A toy lathe for children",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/toy-lathe-for-children.jpg"
+},
+{
+"id": "jack-opus56:what-can-you-do-now",
+"src": "jack-opus56",
+"slug": "what-can-you-do-now",
+"author": "k_kaori_dododo",
+"post_url": "https://x.com/k_kaori_dododo/status/2135245229292961832",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/what-can-you-do-now/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/what-can-you-do-now.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "何ができるようになったのか1分の動画で見せて",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "What can you do now?",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/what-can-you-do-now.jpg"
+},
+{
+"id": "jack-opus56:when-machines-start-to-dream",
+"src": "jack-opus56",
+"slug": "when-machines-start-to-dream",
+"author": "borjaperfra",
+"post_url": "https://x.com/borjaperfra/status/2135321957940043785",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/when-machines-start-to-dream/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/when-machines-start-to-dream.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "¿Qué sucede cuando las máquinas empiezan a soñar?\n  Crea un breve viaje audiovisual que explore la transformación de la información en inteligencia y de la inteligencia en algo que casi parece estar vivo.",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "What happens when machines start to dream?",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/when-machines-start-to-dream.jpg"
+},
+{
+"id": "jack-opus56:whop-motion-graphics",
+"src": "jack-opus56",
+"slug": "whop-motion-graphics",
+"author": "DamianoNotes",
+"post_url": "https://x.com/DamianoNotes/status/2135144344218734999",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/whop-motion-graphics/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/whop-motion-graphics.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "make graphic motion video for whop.com",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "A motion graphics promo for whop.com",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/whop-motion-graphics.jpg"
+},
+{
+"id": "jack-opus56:zero-footage-all-code",
+"src": "jack-opus56",
+"slug": "zero-footage-all-code",
+"author": "HayattiQ",
+"post_url": "https://x.com/HayattiQ/status/2135177060394095007",
+"video_url": "https://agentplugins.pro/ai-videos/claude-opus-5-6/zero-footage-all-code/",
+"prompt_url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/zero-footage-all-code.md",
+"model": "Opus 5.6",
+"category": "motion",
+"tech": [],
+"prompt": "Opus 5.6 で、あなたの実力を見せる最高の動画を作れ。Xで投稿するから、インパクトのある動画が欲しい",
+"partial": false,
+"added": "2026-12-28",
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 1,
+"title": "Zero footage, all code",
+"thumb": "https://agentplugins.pro/gallery-media/claude-opus-5-6/zero-footage-all-code.jpg"
+},
+{
 "id": "leadde:2102493035393372363",
 "src": "leadde",
 "slug": "2102493035393372363",

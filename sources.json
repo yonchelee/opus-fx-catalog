@@ -1,5 +1,17 @@
 [
  {
+  "id": "jack-opus56",
+  "name": "JackChen-me/awesome-claude-opus-5.6-videos",
+  "type": "manual",
+  "repo": "JackChen-me/awesome-claude-opus-5.6-videos",
+  "branch": "main",
+  "path": "skills/claude-opus-5-6-videos/cases.jsonl",
+  "prompt_url_tpl": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos/blob/main/prompts/{slug}.md",
+  "model": "Opus 5.6",
+  "status": "manual",
+  "note": "Opus 5.6(2026-12-21 공식 발표) 영상 134편 모음(CC0). 작성자가 직접 공개한 프롬프트 48편만 원문 그대로 반영(2026-12-28 주간 Routine). 각 프롬프트 파일에 작성자가 올린 위치 링크가 있고, 1편(clay-spark)은 스크린샷을 옮겨 적은 것. 프롬프트 없는 86행이 들어오지 않게 수동. 제목은 모음 작성자가 붙인 것, 프롬프트·영상 권리는 각 작성자."
+ },
+ {
   "id": "leadde",
   "name": "LeaddeOpenLab/awesome-opus-5-5-video-prompts",
   "type": "case_library",
