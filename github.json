@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T01:42:28Z",
+"updated": "2027-01-01T01:59:41Z",
 "items": [
 {
 "id": "gh:1506376",
@@ -23,7 +23,7 @@
 "pushed_at": "2022-10-24T19:04:28Z",
 "archived": false,
 "stars": 858,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/drojdjou/J3D/master/thumbs/proj_rectify.jpg",
@@ -75,7 +75,7 @@
 "pushed_at": "2025-04-29T08:13:09Z",
 "archived": false,
 "stars": 2549,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "http://ykob.github.io/sketch-threejs/img/common/ogp_common.jpg",
@@ -134,7 +134,7 @@
 "pushed_at": "2025-03-26T04:44:42Z",
 "archived": false,
 "stars": 452,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/kbinani/colormap-shaders/master/sample/transform_rainbow.png",
@@ -188,7 +188,7 @@
 "pushed_at": "2016-12-15T01:22:24Z",
 "archived": false,
 "stars": 876,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/spite/polygon-shredder/master/snapshot.jpg",
@@ -242,7 +242,7 @@
 "pushed_at": "2018-07-24T08:21:42Z",
 "archived": false,
 "stars": 537,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "http://i.imgur.com/Mtznb1y.gif",
@@ -299,8 +299,8 @@
 "created_at": "2016-11-19T16:57:10Z",
 "pushed_at": "2025-04-18T02:01:05Z",
 "archived": false,
-"stars": 1054,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 1055,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "http://i.imgur.com/cNj4Ton.png",
@@ -352,8 +352,8 @@
 "created_at": "2017-08-22T21:30:33Z",
 "pushed_at": "2024-11-12T13:29:23Z",
 "archived": false,
-"stars": 17116,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 17145,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/PavelDoGreat/WebGL-Fluid-Simulation/master/screenshot.jpg?raw=true",
@@ -377,9 +377,9 @@
 "added": "2026-10-10",
 "check": "preview",
 "trend": {
-"delta": 45,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 69,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -415,7 +415,7 @@
 "pushed_at": "2023-09-07T08:52:33Z",
 "archived": false,
 "stars": 990,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/andydbc/HologramShader/master/Screenshots/screen00.gif",
@@ -468,7 +468,7 @@
 "pushed_at": "2026-11-22T03:26:01Z",
 "archived": false,
 "stars": 1337,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/anvaka/fieldplay/wiki/images/field_1.png",
@@ -529,7 +529,7 @@
 "pushed_at": "2024-06-10T07:58:35Z",
 "archived": false,
 "stars": 909,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/andydbc/unity-frosted-glass/master/Screenshots/screen0.gif",
@@ -587,7 +587,7 @@
 "pushed_at": "2025-06-23T05:56:48Z",
 "archived": false,
 "stars": 3885,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Rezmason/matrix/master/screenshot.png?raw=true",
@@ -655,7 +655,7 @@
 "pushed_at": "2025-02-10T04:13:22Z",
 "archived": false,
 "stars": 861,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/BrutPitt/myRepos/master/glChAoSP/screenShots/cockpitSettings.jpg",
@@ -716,7 +716,7 @@
 "pushed_at": "2025-08-04T16:56:47Z",
 "archived": false,
 "stars": 586,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/kousun12/eternal/master/nude.png",
@@ -770,10 +770,10 @@
 "url": "https://github.com/Schneegans/Burn-My-Windows",
 "license": "GPL-3.0",
 "created_at": "2021-12-13T14:39:39Z",
-"pushed_at": "2026-12-27T10:52:57Z",
+"pushed_at": "2026-12-31T05:29:38Z",
 "archived": false,
 "stars": 3127,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Schneegans/Burn-My-Windows/main/docs/pics/custom.jpg",
@@ -837,7 +837,7 @@
 "pushed_at": "2026-11-11T16:18:48Z",
 "archived": false,
 "stars": 169,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/trebeljahr/fractal-garden/main/docs/marketing/screenshots/mandelbrot-double-spiral.webp",
@@ -896,7 +896,7 @@
 "pushed_at": "2026-11-25T08:53:29Z",
 "archived": false,
 "stars": 4605,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/hepengwei/visualization-collection/master/src/images/readme/visualDesign.gif",
@@ -959,7 +959,7 @@
 "pushed_at": "2025-03-29T05:31:57Z",
 "archived": false,
 "stars": 792,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/Gaolingx/GenshinCelShaderURP/raw/main/Pictures/v2-a3d4261c39610463c839c9ecb0a07074_r.jpg",
@@ -1011,7 +1011,7 @@
 "pushed_at": "2026-12-19T04:35:19Z",
 "archived": false,
 "stars": 78,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/ryanw-mobile/compose-pager-demo/main/screenshots/240801_animated_wide.gif",
@@ -1058,7 +1058,7 @@
 "pushed_at": "2026-10-03T03:03:23Z",
 "archived": false,
 "stars": 112,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/1a430aef-1d23-42b3-a392-de67d64f3da5",
@@ -1108,8 +1108,8 @@
 "created_at": "2024-07-02T06:23:25Z",
 "pushed_at": "2026-12-21T13:13:40Z",
 "archived": false,
-"stars": 2232,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 2231,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://z2586300277.github.io/3d-file-server/images/yy.jpg",
@@ -1160,7 +1160,7 @@
 "pushed_at": "2025-01-21T02:41:35Z",
 "archived": false,
 "stars": 574,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -1212,10 +1212,10 @@
 "url": "https://github.com/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers",
 "license": "Apache-2.0",
 "created_at": "2026-02-09T02:34:13Z",
-"pushed_at": "2026-12-30T14:50:58Z",
+"pushed_at": "2026-12-31T07:30:22Z",
 "archived": false,
 "stars": 107,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers/main/app/src/main/res/drawable/ic_launcher_wallpaper.png",
@@ -1241,8 +1241,8 @@
 "check": "preview",
 "trend": {
 "delta": 5,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -1281,8 +1281,8 @@
 "created_at": "2026-02-20T16:11:55Z",
 "pushed_at": "2026-12-23T02:19:35Z",
 "archived": false,
-"stars": 6034,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 6035,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/srizzon/git-city/main/public/og-image.png",
@@ -1347,10 +1347,10 @@
 "url": "https://github.com/asdfghj1237890/mini-macau",
 "license": "MIT",
 "created_at": "2026-04-16T11:03:10Z",
-"pushed_at": "2026-12-31T00:13:20Z",
+"pushed_at": "2027-01-01T00:10:37Z",
 "archived": false,
 "stars": 647,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://mini-map-macau.app/og-image.png",
@@ -1418,8 +1418,8 @@
 "created_at": "2026-09-10T02:29:35Z",
 "pushed_at": "2026-12-25T05:18:29Z",
 "archived": false,
-"stars": 796,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 799,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/blixvip/MotionClone/main/docs/images/motionclone-wordmark.png",
@@ -1442,9 +1442,9 @@
 "added": "2026-10-10",
 "check": "preview",
 "trend": {
-"delta": 30,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 29,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -1497,8 +1497,8 @@
 "created_at": "2026-09-18T18:09:18Z",
 "pushed_at": "2026-12-22T07:06:51Z",
 "archived": false,
-"stars": 1511,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 1514,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/blixvip/NullMotion/main/docs/logo.png",
@@ -1521,9 +1521,9 @@
 "added": "2026-10-10",
 "check": "preview",
 "trend": {
-"delta": 15,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 18,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -1566,8 +1566,8 @@
 "created_at": "2026-09-24T19:23:55Z",
 "pushed_at": "2026-11-10T15:19:46Z",
 "archived": false,
-"stars": 300,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 301,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/mkturkcan/valdrada/main/docs/assets/figures/hero.jpg",
@@ -1589,7 +1589,12 @@
 "last_checked": "2026-12-21T00:00:51Z",
 "added": "2026-10-10",
 "check": "preview",
-"trend": null,
+"trend": {
+"delta": 5,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
+"days": 7.0
+},
 "trend_note": null,
 "x_ids": [],
 "sources": [
@@ -1625,7 +1630,7 @@
 "pushed_at": "2026-11-21T17:25:14Z",
 "archived": false,
 "stars": 2,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/ForJiang/image-to-splat/main/docs/screenshot.png",
@@ -1691,7 +1696,7 @@
 "pushed_at": "2026-12-30T21:44:02Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/cyanheads/tonoscope/main/docs/images/title.jpg",
@@ -1750,7 +1755,7 @@
 "pushed_at": "2026-09-28T14:12:06Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/sundyme/event-horizon/main/media/poster.jpg",
@@ -1819,7 +1824,7 @@
 "pushed_at": "2026-10-06T10:33:52Z",
 "archived": false,
 "stars": 65,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/earthwalker17/map-of-middle-earth/main/docs/images/film-poster.png",
@@ -1886,7 +1891,7 @@
 "pushed_at": "2026-12-23T06:19:37Z",
 "archived": false,
 "stars": 21,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/howardc38/motion-fx-lab/main/media/intro.gif?v=intro-7",
@@ -1953,7 +1958,7 @@
 "pushed_at": "2026-10-26T16:07:33Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Velmet44/rmbg/main/docs/images/sample-split.png",
@@ -2006,7 +2011,7 @@
 "pushed_at": "2026-09-30T09:23:03Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/max-schwegele/stable-curves-visualizer/main/docs/assets/readme/genus-2-tour.gif",
@@ -2059,7 +2064,7 @@
 "pushed_at": "2026-12-21T19:56:42Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/someone-in-texas/screensavers-for-mac/main/docs/images/city-drift.png",
@@ -2115,7 +2120,7 @@
 "pushed_at": "2026-10-13T13:29:47Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -2173,7 +2178,7 @@
 "pushed_at": "2026-10-17T14:52:43Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/InariNGT-Ofiicial/DS-DFH-1/main/assets/preview.png",
@@ -2235,7 +2240,7 @@
 "pushed_at": "2026-10-12T10:26:33Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Daniele-Cangi/squishy-lab/main/docs/images/playground-desktop.png",
@@ -2292,7 +2297,7 @@
 "pushed_at": "2026-10-04T04:42:22Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/blendi-remade/pixel-pet/main/docs/portal.gif",
@@ -2339,7 +2344,7 @@
 "pushed_at": "2026-11-21T06:17:07Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -2393,8 +2398,8 @@
 "created_at": "2026-10-04T19:41:49Z",
 "pushed_at": "2026-12-24T19:29:16Z",
 "archived": false,
-"stars": 171,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 172,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Khalidabdi1/factory/main/docs/factory-yard.png",
@@ -2460,7 +2465,7 @@
 "pushed_at": "2026-12-25T12:36:32Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/evoluteur/reaction-diffusion/main/reaction-diffusion.png",
@@ -2522,7 +2527,7 @@
 "pushed_at": "2026-10-07T06:35:04Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Goldfish76/the-sky-that-night/main/docs/hero.jpg",
@@ -2583,7 +2588,7 @@
 "pushed_at": "2026-10-05T02:02:07Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -2652,7 +2657,7 @@
 "pushed_at": "2026-11-21T02:10:50Z",
 "archived": false,
 "stars": 119,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -2708,7 +2713,7 @@
 "pushed_at": "2026-10-18T13:06:24Z",
 "archived": false,
 "stars": 127,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/deity6/softlab/main/docs/screenshots/home-light.png",
@@ -2767,7 +2772,7 @@
 "pushed_at": "2026-11-01T10:32:22Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/tadazly/hanagoyomi/main/docs/images/hanagoyomi-gallery.jpg",
@@ -2824,7 +2829,7 @@
 "pushed_at": "2026-10-06T15:59:42Z",
 "archived": false,
 "stars": 167,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Tunai-0511/meme67-art-history/main/docs/cover.jpg",
@@ -2886,7 +2891,7 @@
 "pushed_at": "2026-10-06T17:49:57Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/mooshmassacre/EasyLiquid/main/docs/interface.png",
@@ -2940,7 +2945,7 @@
 "pushed_at": "2026-10-08T09:35:28Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/zlbigger/desktop-magic-carpet/main/docs/images/desktop-fold-preview.png",
@@ -2996,7 +3001,7 @@
 "pushed_at": "2026-10-10T10:45:42Z",
 "archived": false,
 "stars": 31,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/winchxyz/platen/main/docs/hero.jpg",
@@ -3054,8 +3059,8 @@
 "created_at": "2026-10-09T23:25:37Z",
 "pushed_at": "2026-10-22T20:17:11Z",
 "archived": false,
-"stars": 41,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 42,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/mrsarac/ff-unmute/master/docs/media/hero.webp",
@@ -3112,7 +3117,7 @@
 "pushed_at": "2025-04-05T14:09:38Z",
 "archived": false,
 "stars": 1567,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -3164,7 +3169,7 @@
 "pushed_at": "2026-03-08T17:54:19Z",
 "archived": false,
 "stars": 516,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -3220,7 +3225,7 @@
 "pushed_at": "2025-06-09T14:32:57Z",
 "archived": false,
 "stars": 585,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/5b008b16-7d46-4e09-af21-d70f6fa2ec20",
@@ -3276,7 +3281,7 @@
 "pushed_at": "2025-02-21T16:18:23Z",
 "archived": false,
 "stars": 412,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/7e0ce578-8084-4205-87d2-d836de155a5e",
@@ -3326,8 +3331,8 @@
 "created_at": "2025-11-11T09:57:52Z",
 "pushed_at": "2026-03-13T09:06:47Z",
 "archived": false,
-"stars": 2644,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 2645,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/knight-L/sc-datav/main/public/demo_0.jpg",
@@ -3352,8 +3357,8 @@
 "check": "preview",
 "trend": {
 "delta": 5,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -3384,7 +3389,7 @@
 "pushed_at": "2024-04-21T18:58:30Z",
 "archived": false,
 "stars": 523,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -3437,7 +3442,7 @@
 "pushed_at": "2018-05-23T10:55:28Z",
 "archived": true,
 "stars": 705,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/inconvergent/differential-line/master/img/ani2.gif?raw=true",
@@ -3489,7 +3494,7 @@
 "pushed_at": "2019-03-10T16:39:31Z",
 "archived": true,
 "stars": 313,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/inconvergent/sand-spline/master/img/img.png?raw=true",
@@ -3548,8 +3553,8 @@
 "created_at": "2021-07-01T10:07:51Z",
 "pushed_at": "2026-12-29T22:28:46Z",
 "archived": false,
-"stars": 580,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 583,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/supermosh/supermosh.github.io/main/cover.png",
@@ -3572,9 +3577,9 @@
 "added": "2026-10-10",
 "check": "preview",
 "trend": {
-"delta": 159,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 162,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -3607,7 +3612,7 @@
 "pushed_at": "2022-12-01T02:13:05Z",
 "archived": true,
 "stars": 357,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -3659,7 +3664,7 @@
 "pushed_at": "2025-10-18T20:17:52Z",
 "archived": false,
 "stars": 309,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://user-images.githubusercontent.com/65209850/210824481-49e4b319-3a68-4cbd-98ec-43d07e35760f.png",
@@ -3715,7 +3720,7 @@
 "pushed_at": "2026-08-06T18:42:10Z",
 "archived": false,
 "stars": 1118,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -3764,7 +3769,7 @@
 "pushed_at": "2020-12-27T06:39:19Z",
 "archived": false,
 "stars": 1234,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/sureJiang/MSRotationTabBar/master/MSRotationTabBar.gif",
@@ -3821,7 +3826,7 @@
 "pushed_at": "2025-11-19T06:56:09Z",
 "archived": false,
 "stars": 342,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/HuangRunHua/swiftui-animation-demo/raw/main/cover.png",
@@ -3880,7 +3885,7 @@
 "pushed_at": "2026-10-12T13:43:20Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://img.youtube.com/vi/CnXsLasY7FU/maxresdefault.jpg",
@@ -3933,7 +3938,7 @@
 "pushed_at": "2026-12-08T13:37:32Z",
 "archived": false,
 "stars": 97,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/amirmushichge/machine-vision/main/public/og.png",
@@ -3991,7 +3996,7 @@
 "pushed_at": "2026-08-29T01:04:29Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/kaolti/omarchy-cosmos-screensaver/master/media/omarchy-cosmos.gif",
@@ -4062,7 +4067,7 @@
 "pushed_at": "2026-10-22T07:41:27Z",
 "archived": false,
 "stars": 39,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/1133b926-5f54-47cf-82cd-0ba96b2522a5",
@@ -4124,7 +4129,7 @@
 "pushed_at": "2026-09-01T09:13:38Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/tantaneity/constellation-dice/main/docs/preview.gif",
@@ -4184,7 +4189,7 @@
 "pushed_at": "2026-09-09T05:47:19Z",
 "archived": false,
 "stars": 540,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/PhiloLabs/fable51-worlds/main/union-square-sf-gpt-astra/media/preview.gif",
@@ -4253,7 +4258,7 @@
 "pushed_at": "2026-09-19T05:28:01Z",
 "archived": false,
 "stars": 79,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/xiyu519/MotionVault/master/docs/assets/demo-site.gif",
@@ -4314,7 +4319,7 @@
 "pushed_at": "2026-12-29T13:17:40Z",
 "archived": false,
 "stars": 11,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -4351,7 +4356,7 @@
 "slug": "NaiwaStudio/NaiWa-Verse",
 "author": "NaiwaStudio",
 "title": "NaiWa-Verse",
-"desc": "奶蛙宇宙 · NAIWA VERSE — 奶蛙与奶家人前世今生、全网搜集素材与 2262 件藏品（16 星座）、奶蛙朋友圈 216 位的总档案馆",
+"desc": "奶蛙宇宙 · NAIWA VERSE — 2253 件藏品、13 个星座的开放星图档案馆：奶蛙与奶家人前世今生、全网搜集素材与 230 位奶蛙朋友圈。",
 "topics": [
 "art-gallery",
 "art-history",
@@ -4375,10 +4380,10 @@
 "url": "https://github.com/NaiwaStudio/NaiWa-Verse",
 "license": "MIT",
 "created_at": "2026-09-05T16:11:47Z",
-"pushed_at": "2026-12-31T01:30:27Z",
+"pushed_at": "2027-01-01T00:56:40Z",
 "archived": false,
 "stars": 49,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Nailong-Studio/NaiLoong-Universe/main/docs/readme-assets/shot-home.png",
@@ -4437,7 +4442,7 @@
 "pushed_at": "2026-09-22T12:02:15Z",
 "archived": false,
 "stars": 27,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/yuanyang749/softie-webgpu/main/docs/images/promo-poster.png",
@@ -4493,7 +4498,7 @@
 "pushed_at": "2026-12-22T15:00:58Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -4551,7 +4556,7 @@
 "pushed_at": "2026-11-11T16:00:03Z",
 "archived": false,
 "stars": 11,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -4606,7 +4611,7 @@
 "pushed_at": "2026-09-12T11:56:53Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/1etu/MeltGL/main/Website/logo.png",
@@ -4662,7 +4667,7 @@
 "pushed_at": "2026-09-24T15:24:01Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Token-Gremlin/gremlin-church/main/assets/screenshots/exterior.png",
@@ -4718,7 +4723,7 @@
 "pushed_at": "2026-09-24T16:14:33Z",
 "archived": false,
 "stars": 34,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/axtonliu/moyun/main/media/preview.jpg",
@@ -4778,7 +4783,7 @@
 "pushed_at": "2026-12-27T17:49:44Z",
 "archived": false,
 "stars": 36,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -4833,7 +4838,7 @@
 "pushed_at": "2026-08-06T16:38:12Z",
 "archived": false,
 "stars": 46,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -4887,7 +4892,7 @@
 "pushed_at": "2026-08-04T08:29:21Z",
 "archived": false,
 "stars": 20,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -4945,7 +4950,7 @@
 "pushed_at": "2026-08-04T14:35:50Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/aipulsedaily/lightning-sim/main/docs/images/hero.jpg",
@@ -5003,7 +5008,7 @@
 "pushed_at": "2026-08-08T00:48:11Z",
 "archived": false,
 "stars": 125,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Mr-funny/hbg-hanzi-chaizi-video/main/docs/imgs/cover.png",
@@ -5059,7 +5064,7 @@
 "pushed_at": "2026-08-23T19:31:09Z",
 "archived": false,
 "stars": 21,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/VictorZakharov/beautiful-water/main/docs/open-water.jpg",
@@ -5118,7 +5123,7 @@
 "pushed_at": "2026-08-17T22:54:34Z",
 "archived": false,
 "stars": 13,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/V1999B/tidepool/main/screenshots/07_poster_brain_open_pilu_2800px.png",
@@ -5186,7 +5191,7 @@
 "pushed_at": "2026-08-17T18:35:44Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Appllama/animated-card-stack/main/docs/images/appllama-logo-light.png",
@@ -5245,8 +5250,8 @@
 "created_at": "2026-08-18T09:59:12Z",
 "pushed_at": "2026-08-18T19:31:59Z",
 "archived": false,
-"stars": 63,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 67,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/squall01337/abyssal-ocean/main/docs/preview.gif",
@@ -5270,7 +5275,12 @@
 "last_checked": "2026-12-23T01:23:14Z",
 "added": "2026-10-12",
 "check": "preview",
-"trend": null,
+"trend": {
+"delta": 5,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
+"days": 7.0
+},
 "trend_note": null,
 "x_ids": [],
 "sources": [
@@ -5313,8 +5323,8 @@
 "created_at": "2026-08-20T07:41:17Z",
 "pushed_at": "2026-12-22T16:55:16Z",
 "archived": false,
-"stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 20,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/HelpFreedom/matrix-rain-saver/main/docs/demo.gif",
@@ -5434,8 +5444,8 @@
 "created_at": "2022-11-29T20:10:52Z",
 "pushed_at": "2026-10-12T15:57:12Z",
 "archived": false,
-"stars": 67,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 68,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/markeasting/THREE-XPBD/master/videos/ezgif-3-06fe46f4ea.gif",
@@ -5491,7 +5501,7 @@
 "pushed_at": "2026-11-23T09:07:57Z",
 "archived": false,
 "stars": 25,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/OpenThree/3dgs-weather/main/public/preview.gif",
@@ -5547,7 +5557,7 @@
 "pushed_at": "2026-10-20T17:31:37Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -5600,7 +5610,7 @@
 "pushed_at": "2026-12-30T11:10:43Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/lloydmeta/stemyla/main/docs/screenshot.png",
@@ -5662,7 +5672,7 @@
 "pushed_at": "2026-11-24T09:10:49Z",
 "archived": false,
 "stars": 137,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Kirito14IT/prompt-spider-ui/main/docs/brand/logo-animated.gif",
@@ -5718,7 +5728,7 @@
 "pushed_at": "2026-11-10T04:09:22Z",
 "archived": false,
 "stars": 865,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/77694823-f4ce-4731-963f-c8bb47c8d7c0",
@@ -5742,9 +5752,9 @@
 "added": "2026-10-14",
 "check": "preview",
 "trend": {
-"delta": 6,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 5,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -5782,7 +5792,7 @@
 "pushed_at": "2026-10-25T04:10:32Z",
 "archived": false,
 "stars": 104,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/ce6388f3-5854-4c13-9d6c-daccac89bf24",
@@ -5803,7 +5813,7 @@
 "level": 2,
 "env_text": "정적 웹 페이지 (내려받아 index.html 을 브라우저로 열기)",
 "first_seen": "2026-10-14T23:54:26Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-10-14",
 "check": "preview",
 "trend": null,
@@ -5844,7 +5854,7 @@
 "pushed_at": "2026-11-08T20:40:09Z",
 "archived": false,
 "stars": 9,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -5897,7 +5907,7 @@
 "pushed_at": "2026-10-13T08:42:38Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/tggo/world360/main/docs/webtoon.png",
@@ -5957,7 +5967,7 @@
 "pushed_at": "2026-10-14T16:29:57Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/sayed1145/glsl-black-hole/main/output/black_hole_poster.png",
@@ -6020,7 +6030,7 @@
 "pushed_at": "2026-10-22T05:18:39Z",
 "archived": false,
 "stars": 38,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/BrokenSource/Pianola/main/website/assets/images/logo.png",
@@ -6075,7 +6085,7 @@
 "pushed_at": "2026-10-15T08:49:17Z",
 "archived": false,
 "stars": 163,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Leonxlnx/golden-temple/main/docs/images/hero.jpg",
@@ -6134,7 +6144,7 @@
 "pushed_at": "2026-12-30T16:27:48Z",
 "archived": false,
 "stars": 35,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -6190,7 +6200,7 @@
 "pushed_at": "2026-12-17T00:14:15Z",
 "archived": false,
 "stars": 77,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/andeplane/atomify/main/atomify.gif",
@@ -6247,7 +6257,7 @@
 "pushed_at": "2026-12-23T07:20:24Z",
 "archived": false,
 "stars": 74,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/fchavonet/creative_coding-flip_book/main/assets/images/screenshots/desktop_page_screenshot-light.webp",
@@ -6307,7 +6317,7 @@
 "pushed_at": "2026-12-10T05:18:06Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/jeremydixon22/omarchy-screensafe/main/docs/gallery/shield.png",
@@ -6359,7 +6369,7 @@
 "pushed_at": "2026-10-16T09:01:16Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -6413,7 +6423,7 @@
 "pushed_at": "2026-12-23T19:28:17Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -6474,7 +6484,7 @@
 "pushed_at": "2026-11-05T19:08:09Z",
 "archived": false,
 "stars": 30,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -6529,7 +6539,7 @@
 "pushed_at": "2026-12-08T00:38:57Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/eduardmur/tesla-roadster-simulator/main/docs/media/curl.gif",
@@ -6589,7 +6599,7 @@
 "pushed_at": "2026-12-19T04:05:33Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Ayfri/4k-minecraft/main/screenshots/hero.webp",
@@ -6653,7 +6663,7 @@
 "pushed_at": "2026-12-10T21:33:48Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/gke0op/argus/main/docs/media/popover.png",
@@ -6713,7 +6723,7 @@
 "pushed_at": "2026-09-19T20:17:01Z",
 "archived": false,
 "stars": 11,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/AbstractOcclusion-gif/unity6-webgpu-interactive-water/main/docs/screenshot.png",
@@ -6779,7 +6789,7 @@
 "pushed_at": "2026-06-30T10:18:07Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/456599bf-d18a-4d8a-b1be-3d5f88e52514",
@@ -6837,7 +6847,7 @@
 "pushed_at": "2026-07-03T07:58:26Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/LinHao-city/StoryMind/main/assets/logo.png",
@@ -6892,7 +6902,7 @@
 "pushed_at": "2026-07-10T14:53:57Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/KilledByAPixel/VirtualPlotter/master/screenshot.png",
@@ -6960,7 +6970,7 @@
 "pushed_at": "2026-07-17T22:32:49Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/CreativeInquiry/GameTrak-Liberation/main/img/gametrak_overview_demo.gif",
@@ -7015,7 +7025,7 @@
 "pushed_at": "2026-12-25T15:43:05Z",
 "archived": false,
 "stars": 22,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/matt-w-horn/morningprint/main/example/example_2.jpeg",
@@ -7074,7 +7084,7 @@
 "pushed_at": "2026-08-23T17:56:07Z",
 "archived": false,
 "stars": 133,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/unable12/codebase-posters/main/docs/posters/react-chrono-grid.png",
@@ -7129,7 +7139,7 @@
 "pushed_at": "2026-07-07T10:58:27Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -7183,7 +7193,7 @@
 "pushed_at": "2026-08-27T06:46:13Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/IngTian/manifold/main/docs/saver-dark.gif",
@@ -7245,7 +7255,7 @@
 "pushed_at": "2026-12-26T04:09:26Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Yyyangshenghao/simple-music/master/build/icon.png",
@@ -7309,7 +7319,7 @@
 "pushed_at": "2026-12-29T18:05:23Z",
 "archived": false,
 "stars": 61,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/egorthinks/git-bonsai/main/assets/bonsai-growth.gif",
@@ -7364,7 +7374,7 @@
 "pushed_at": "2026-07-14T11:57:43Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/bob6664569/open-water/main/site/ogimage.png",
@@ -7419,7 +7429,7 @@
 "pushed_at": "2026-12-08T13:37:57Z",
 "archived": false,
 "stars": 98,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/amirmushichge/world-cup-letter-flags/main/docs/preview.png",
@@ -7474,7 +7484,7 @@
 "pushed_at": "2026-10-14T19:07:46Z",
 "archived": false,
 "stars": 34,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/kajukabla/3d-life-sim/main/docs/demo2.webp",
@@ -7529,7 +7539,7 @@
 "pushed_at": "2026-07-21T09:43:45Z",
 "archived": false,
 "stars": 15,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -7589,7 +7599,7 @@
 "pushed_at": "2026-07-23T08:56:33Z",
 "archived": false,
 "stars": 12,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://img.youtube.com/vi/9APVoE65qfs/maxresdefault.jpg",
@@ -7644,7 +7654,7 @@
 "pushed_at": "2026-10-12T21:38:55Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -7696,8 +7706,8 @@
 "created_at": "2026-07-27T05:55:00Z",
 "pushed_at": "2026-08-11T12:41:13Z",
 "archived": false,
-"stars": 81,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 82,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Steve245270533/three-stylized/master/cover.jpeg",
@@ -7720,9 +7730,9 @@
 "added": "2026-10-18",
 "check": "preview",
 "trend": {
-"delta": 9,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 10,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -7768,7 +7778,7 @@
 "pushed_at": "2026-11-06T09:10:07Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/PiccataPro/strata-pc-simulator/main/docs/assets/demo.gif",
@@ -7827,7 +7837,7 @@
 "pushed_at": "2026-12-08T18:06:04Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/lalimi/claude-reelsmith/main/docs/img/demo.gif",
@@ -7882,7 +7892,7 @@
 "pushed_at": "2026-12-16T08:22:00Z",
 "archived": false,
 "stars": 167,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/owenmcateer/Motus-Art/master/assets/img/preview/genuary2026.png",
@@ -7941,7 +7951,7 @@
 "pushed_at": "2026-10-19T11:19:43Z",
 "archived": false,
 "stars": 51,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://user-images.githubusercontent.com/1194059/193450370-278ae448-c71b-4282-9045-2f8097a3f6cf.gif",
@@ -7997,7 +8007,7 @@
 "pushed_at": "2026-11-07T09:32:53Z",
 "archived": false,
 "stars": 337,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Azure12355/weilanx-claude-videos/main/docs/assets/styles/blackgold.jpg",
@@ -8020,12 +8030,7 @@
 "last_checked": "2026-12-30T01:52:35Z",
 "added": "2026-10-20",
 "check": "preview",
-"trend": {
-"delta": 5,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
-"days": 7.0
-},
+"trend": null,
 "trend_note": null,
 "x_ids": [],
 "sources": [
@@ -8057,7 +8062,7 @@
 "pushed_at": "2026-10-20T08:46:29Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -8111,7 +8116,7 @@
 "pushed_at": "2026-10-20T08:04:27Z",
 "archived": false,
 "stars": 37,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/3c924fb5-54d0-4c53-9e04-9701cd5661d6",
@@ -8131,7 +8136,7 @@
 "level": 3,
 "env_text": "외부 프로그램·네이티브 환경 (C#)",
 "first_seen": "2026-10-20T23:52:03Z",
-"last_checked": "2026-12-17T01:46:38Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-10-20",
 "check": "preview",
 "trend": null,
@@ -8159,7 +8164,7 @@
 "pushed_at": "2026-12-13T09:14:19Z",
 "archived": false,
 "stars": 64,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://tympanus.net/codrops/wp-content/uploads/2023/08/ConnectedGrid_feat.jpg",
@@ -8178,7 +8183,7 @@
 "level": 2,
 "env_text": "정적 웹 페이지 (내려받아 index.html 을 브라우저로 열기)",
 "first_seen": "2026-10-20T23:52:03Z",
-"last_checked": "2026-12-17T01:46:38Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-10-20",
 "check": "preview",
 "trend": null,
@@ -8214,7 +8219,7 @@
 "pushed_at": "2026-10-20T07:30:43Z",
 "archived": false,
 "stars": 147,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/RoyceBella-commits/The-Pelican-Test/main/media/cover.jpg",
@@ -8233,7 +8238,7 @@
 "level": 2,
 "env_text": "Node.js 프로젝트 (내려받아 npm 설치 후 실행)",
 "first_seen": "2026-10-20T23:52:03Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-10-20",
 "check": "preview",
 "trend": null,
@@ -8270,7 +8275,7 @@
 "pushed_at": "2026-11-12T10:32:08Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Rayman0106/f1-economics-3d-deck/main/docs/media/track.jpg?v=final-j-20261112",
@@ -8328,7 +8333,7 @@
 "pushed_at": "2026-10-20T19:16:32Z",
 "archived": false,
 "stars": 78,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/willwaltz/globes/main/docs/images/hero.jpg",
@@ -8348,7 +8353,7 @@
 "level": 2,
 "env_text": "Node.js 프로젝트 (내려받아 npm 설치 후 실행)",
 "first_seen": "2026-10-20T23:52:03Z",
-"last_checked": "2026-12-17T01:46:38Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-10-20",
 "check": "preview",
 "trend": null,
@@ -8385,7 +8390,7 @@
 "pushed_at": "2026-12-28T06:15:25Z",
 "archived": false,
 "stars": 67,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/MiguelCarino/CyberCity/main/docs/street.png",
@@ -8404,7 +8409,7 @@
 "level": 2,
 "env_text": "정적 웹 페이지 (내려받아 index.html 을 브라우저로 열기)",
 "first_seen": "2026-10-22T00:00:12Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-10-22",
 "check": "preview",
 "trend": null,
@@ -8444,7 +8449,7 @@
 "pushed_at": "2026-12-16T05:11:04Z",
 "archived": false,
 "stars": 13,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/bradbrok/destruct-o-vision/main/media/showcase.gif",
@@ -8500,7 +8505,7 @@
 "pushed_at": "2026-10-22T03:08:07Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/sweetcornna/agentreel/main/docs/images/demo-light-title.jpg",
@@ -8559,7 +8564,7 @@
 "pushed_at": "2026-10-22T06:53:37Z",
 "archived": false,
 "stars": 13,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/SiddDevZ/horizon/main/docs/media/hero.png",
@@ -8619,7 +8624,7 @@
 "pushed_at": "2026-10-22T20:01:33Z",
 "archived": false,
 "stars": 57,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/YALDAKHOSHPEY/Burger_Builder/main/images/banner.jpg",
@@ -8671,7 +8676,7 @@
 "pushed_at": "2026-10-23T16:42:52Z",
 "archived": false,
 "stars": 54,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/transitive-bullshit/apple-music-effect/main/docs/preview.webp",
@@ -8729,10 +8734,10 @@
 "url": "https://github.com/nudibranchrecords/hedron",
 "license": "AGPL-3.0",
 "created_at": "2018-02-22T15:29:25Z",
-"pushed_at": "2026-12-23T18:58:40Z",
+"pushed_at": "2026-12-31T04:43:29Z",
 "archived": false,
 "stars": 518,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "http://nudibranchrecords.github.io/hedron/title.gif",
@@ -8784,7 +8789,7 @@
 "pushed_at": "2026-10-23T16:37:38Z",
 "archived": false,
 "stars": 31,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/vinhnx/tui-shimmer/main/resources/vtcode.gif",
@@ -8842,7 +8847,7 @@
 "pushed_at": "2026-10-23T03:03:25Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/dodola/magicglass/main/docs/screenshots/01-liquid-glass.png",
@@ -8898,7 +8903,7 @@
 "pushed_at": "2026-10-23T19:46:49Z",
 "archived": false,
 "stars": 139,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Leonxlnx/napali/main/media/overview.jpg",
@@ -8956,7 +8961,7 @@
 "pushed_at": "2026-10-24T17:40:06Z",
 "archived": false,
 "stars": 483,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -9022,8 +9027,8 @@
 "created_at": "2026-10-24T21:44:42Z",
 "pushed_at": "2026-12-03T23:07:25Z",
 "archived": false,
-"stars": 64,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 65,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -9045,7 +9050,12 @@
 "last_checked": "2026-12-21T00:00:51Z",
 "added": "2026-10-24",
 "check": "preview",
-"trend": null,
+"trend": {
+"delta": 5,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
+"days": 7.0
+},
 "trend_note": null,
 "x_ids": [],
 "sources": [
@@ -9083,7 +9093,7 @@
 "pushed_at": "2026-09-04T18:25:09Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -9139,7 +9149,7 @@
 "pushed_at": "2026-09-25T07:48:24Z",
 "archived": false,
 "stars": 211,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -9263,7 +9273,7 @@
 "pushed_at": "2026-06-20T16:47:46Z",
 "archived": false,
 "stars": 61,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/sakuraoxo-clio/sakura-animate-text/main/demo/media/preview.gif",
@@ -9325,7 +9335,7 @@
 "pushed_at": "2026-06-24T16:33:52Z",
 "archived": false,
 "stars": 14,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/shakeebshaan/packet-highway/main/media/demo.gif",
@@ -9381,7 +9391,7 @@
 "pushed_at": "2026-12-10T09:55:46Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Xebet/3d-packing-simulator/main/docs/screenshots/workbench-light.png",
@@ -9437,10 +9447,10 @@
 "url": "https://github.com/Makakashan/F1TrackViewer",
 "license": "MIT",
 "created_at": "2026-06-17T12:01:39Z",
-"pushed_at": "2026-12-31T01:45:10Z",
+"pushed_at": "2026-12-31T13:55:57Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Makakashan/F1TrackViewer/main/docs/screenshots/monaco.webp",
@@ -9503,7 +9513,7 @@
 "pushed_at": "2026-12-30T22:36:13Z",
 "archived": false,
 "stars": 9,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/obook/artouste/main/docs/artouste-en-vol.png",
@@ -9555,10 +9565,10 @@
 "url": "https://github.com/AnthonyBSong/git-contrib-viz",
 "license": "MIT",
 "created_at": "2026-06-24T19:00:29Z",
-"pushed_at": "2026-12-30T04:03:27Z",
+"pushed_at": "2026-12-31T04:15:20Z",
 "archived": false,
 "stars": 17,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/AnthonyBSong/git-contrib-viz/main/docs/images/pacman-and-dogs.gif",
@@ -9610,7 +9620,7 @@
 "pushed_at": "2026-09-17T01:11:22Z",
 "archived": false,
 "stars": 145,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/a10b40c7-b147-4dfa-8208-28ebb4003cfc",
@@ -9663,8 +9673,8 @@
 "created_at": "2026-10-25T10:44:09Z",
 "pushed_at": "2026-12-10T10:18:01Z",
 "archived": false,
-"stars": 33,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 34,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Devansh-Singhal/send-a-bouquet/main/demo.gif",
@@ -9727,7 +9737,7 @@
 "pushed_at": "2026-10-26T04:54:45Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -9790,7 +9800,7 @@
 "pushed_at": "2026-12-20T19:03:30Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/vvvivaldy/curio-motion/main/docs/assets/v2-3/curio-motion-2.3.webp",
@@ -9847,8 +9857,8 @@
 "created_at": "2018-09-13T07:42:02Z",
 "pushed_at": "2026-10-29T04:07:21Z",
 "archived": false,
-"stars": 154,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 155,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/penandlim/JL-s-Unity-Blend-Modes/master/samples/inputs.png",
@@ -9904,7 +9914,7 @@
 "pushed_at": "2026-12-30T19:52:54Z",
 "archived": false,
 "stars": 114,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://img.youtube.com/vi/OQXdHLKH3ok/maxresdefault.jpg",
@@ -9961,7 +9971,7 @@
 "pushed_at": "2026-12-24T02:29:27Z",
 "archived": false,
 "stars": 21,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/oshikaidesu/motolii/main/docs/pictures/tabs/window.jpg",
@@ -10018,7 +10028,7 @@
 "pushed_at": "2026-10-31T19:46:30Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/librecosta/wavefield/main/docs/assets/wavefield-preview.webp",
@@ -10074,7 +10084,7 @@
 "pushed_at": "2026-12-01T01:45:57Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/tweakyourpc/showrig/main/docs/hero.jpg",
@@ -10132,7 +10142,7 @@
 "pushed_at": "2026-11-21T11:20:53Z",
 "archived": false,
 "stars": 38,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/berkebasbay/loopset/main/docs/media/readme-hero.png",
@@ -10187,7 +10197,7 @@
 "pushed_at": "2026-10-28T20:36:52Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/rbznr/Particles/main/docs/morph-frames.png",
@@ -10237,7 +10247,7 @@
 "pushed_at": "2026-12-13T09:14:45Z",
 "archived": false,
 "stars": 14,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/codrops/LookbookHoverEffects/main/og-image.jpg",
@@ -10296,7 +10306,7 @@
 "pushed_at": "2026-10-29T22:22:11Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Morningstar777-star/Happy-New-Year-2027/main/docs/assets/demo_walkthrough.gif",
@@ -10361,8 +10371,8 @@
 "created_at": "2026-10-30T07:49:05Z",
 "pushed_at": "2026-12-23T13:48:54Z",
 "archived": false,
-"stars": 1778,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 1779,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/kevinraymond/florilegium/main/gallery/seeds.gif",
@@ -10386,8 +10396,8 @@
 "check": "preview",
 "trend": {
 "delta": 43,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -10427,7 +10437,7 @@
 "pushed_at": "2026-12-06T10:02:12Z",
 "archived": false,
 "stars": 24,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/arijit-debug/LyricalStudio/main/public/icon-192.png",
@@ -10488,7 +10498,7 @@
 "pushed_at": "2026-11-01T06:27:29Z",
 "archived": false,
 "stars": 13,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/krisyangdev/yarn-world/main/docs/intro.webp",
@@ -10544,7 +10554,7 @@
 "pushed_at": "2026-11-02T04:45:30Z",
 "archived": false,
 "stars": 11,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Sam1983Aing/senna-800kg/main/media/senna-hero.jpg",
@@ -10600,8 +10610,8 @@
 "created_at": "2026-11-02T21:42:25Z",
 "pushed_at": "2026-12-18T15:44:29Z",
 "archived": false,
-"stars": 104,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 106,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/pursurer/ascii-koi/main/media/hero.gif",
@@ -10620,10 +10630,15 @@
 "level": 2,
 "env_text": "정적 웹 페이지 (내려받아 index.html 을 브라우저로 열기)",
 "first_seen": "2026-11-03T02:54:08Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-11-03",
 "check": "preview",
-"trend": null,
+"trend": {
+"delta": 5,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
+"days": 7.0
+},
 "trend_note": null,
 "x_ids": [],
 "sources": [
@@ -10661,7 +10676,7 @@
 "pushed_at": "2026-12-29T07:30:44Z",
 "archived": false,
 "stars": 53,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/xfenix/slidemachina/main/docs/readme/morph-transition.webp",
@@ -10682,7 +10697,7 @@
 "level": 2,
 "env_text": "Node.js 프로젝트 (내려받아 npm 설치 후 실행)",
 "first_seen": "2026-11-04T01:19:46Z",
-"last_checked": "2026-12-17T01:46:38Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-11-04",
 "check": "preview",
 "trend": null,
@@ -10726,7 +10741,7 @@
 "pushed_at": "2026-11-25T21:46:48Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/dtt-github/construction-site-simulation/main/assets/screenshots/showcase_machines.png",
@@ -10779,7 +10794,7 @@
 "pushed_at": "2026-11-03T07:28:21Z",
 "archived": false,
 "stars": 32,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/oxomkbk/Interactive-Playground/main/screenshots/1.png",
@@ -10798,7 +10813,7 @@
 "level": 2,
 "env_text": "정적 웹 페이지 (내려받아 index.html 을 브라우저로 열기)",
 "first_seen": "2026-11-04T01:19:46Z",
-"last_checked": "2026-12-17T01:46:38Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-11-04",
 "check": "preview",
 "trend": null,
@@ -10833,7 +10848,7 @@
 "pushed_at": "2026-11-30T08:05:05Z",
 "archived": false,
 "stars": 131,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -10852,7 +10867,7 @@
 "level": 2,
 "env_text": "코드 저장소 (실행 방법은 README 확인)",
 "first_seen": "2026-11-05T01:27:46Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-11-05",
 "check": "preview",
 "trend": null,
@@ -10892,8 +10907,8 @@
 "created_at": "2026-11-04T02:25:38Z",
 "pushed_at": "2026-11-04T12:01:51Z",
 "archived": false,
-"stars": 934,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 935,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/yusen-dev/living-ascii/main/assets/readme/hero.webp",
@@ -10914,13 +10929,13 @@
 "level": 2,
 "env_text": "Node.js 프로젝트 (내려받아 npm 설치 후 실행)",
 "first_seen": "2026-11-05T01:27:46Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-11-05",
 "check": "preview",
 "trend": {
 "delta": 10,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -10962,7 +10977,7 @@
 "pushed_at": "2026-11-06T03:41:27Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Fanaperana/partiworld/main/docs/screenshots/autumn.png",
@@ -10981,7 +10996,7 @@
 "level": 3,
 "env_text": "외부 프로그램·네이티브 환경 (Rust)",
 "first_seen": "2026-11-05T01:27:46Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-11-05",
 "check": "preview",
 "trend": null,
@@ -11030,7 +11045,7 @@
 "pushed_at": "2026-12-14T17:11:14Z",
 "archived": false,
 "stars": 59,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/hook-365/adsb-3d/master/Airspace.jpg",
@@ -11088,8 +11103,8 @@
 "created_at": "2026-11-05T04:20:35Z",
 "pushed_at": "2026-11-05T17:03:52Z",
 "archived": false,
-"stars": 154,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 155,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/kubai087/glasswork/main/media/preview.jpg",
@@ -11114,9 +11129,9 @@
 "added": "2026-11-06",
 "check": "preview",
 "trend": {
-"delta": 7,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 8,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -11156,7 +11171,7 @@
 "pushed_at": "2026-11-05T13:49:18Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -11216,7 +11231,7 @@
 "pushed_at": "2026-11-05T16:32:51Z",
 "archived": false,
 "stars": 21,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/makerjackie/the-big-one/main/docs/cover.jpg",
@@ -11281,8 +11296,8 @@
 "created_at": "2024-05-23T16:52:25Z",
 "pushed_at": "2026-12-20T00:56:25Z",
 "archived": false,
-"stars": 57,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 56,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/12fc7124-676c-4da0-a0bc-5f29cea5e0ae",
@@ -11344,7 +11359,7 @@
 "pushed_at": "2026-09-14T12:23:14Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/kegashin/mantle/main/assets/readme/mantle-editor.png",
@@ -11400,7 +11415,7 @@
 "pushed_at": "2026-05-08T16:49:32Z",
 "archived": false,
 "stars": 12,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/2f676135-61c5-4156-8b8f-272247328008",
@@ -11454,7 +11469,7 @@
 "pushed_at": "2026-05-17T17:49:12Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -11511,7 +11526,7 @@
 "pushed_at": "2026-05-12T21:45:18Z",
 "archived": false,
 "stars": 16,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -11567,7 +11582,7 @@
 "pushed_at": "2026-05-09T00:05:24Z",
 "archived": false,
 "stars": 17,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/boona13/threejs-grass-water-shaders/main/docs/preview.png",
@@ -11626,7 +11641,7 @@
 "pushed_at": "2026-12-14T13:58:02Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -11682,10 +11697,10 @@
 "url": "https://github.com/paulrobello/small-world",
 "license": "MIT",
 "created_at": "2026-05-12T03:52:09Z",
-"pushed_at": "2026-12-16T16:30:08Z",
+"pushed_at": "2026-12-31T20:23:39Z",
 "archived": false,
 "stars": 17,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/paulrobello/small-world/main/screenshots/small-world-verdant-2676.png",
@@ -11752,8 +11767,8 @@
 "created_at": "2026-05-19T19:45:59Z",
 "pushed_at": "2026-12-30T22:38:27Z",
 "archived": false,
-"stars": 291,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 295,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/matinmonshizadeh/animation-handbook/main/docs/hero.webp",
@@ -11778,8 +11793,8 @@
 "check": "preview",
 "trend": {
 "delta": 40,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -11811,10 +11826,10 @@
 "url": "https://github.com/voich2014/mandel_zoom_abyss",
 "license": "MIT",
 "created_at": "2026-05-24T06:50:53Z",
-"pushed_at": "2026-12-29T05:14:21Z",
+"pushed_at": "2026-12-31T16:38:16Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/voich2014/mandel_zoom_abyss/main/mandel.png",
@@ -11870,7 +11885,7 @@
 "pushed_at": "2026-10-23T13:25:01Z",
 "archived": false,
 "stars": 23,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/norika1207-lab/llm-neuron-atlas/main/docs/atlas-hero.png",
@@ -11925,7 +11940,7 @@
 "pushed_at": "2026-12-14T17:01:46Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/ovinidev/LofiCity/main/public/screens/praca-matriz-dia.png",
@@ -11978,7 +11993,7 @@
 "pushed_at": "2026-12-13T09:15:15Z",
 "archived": false,
 "stars": 122,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://tympanus.net/codrops/wp-content/uploads/2022/05/scrollanimations_feat.jpg",
@@ -12030,10 +12045,10 @@
 "url": "https://github.com/Comett1225/AbsentMotion",
 "license": "Apache-2.0",
 "created_at": "2026-10-18T07:48:46Z",
-"pushed_at": "2026-12-29T15:23:48Z",
+"pushed_at": "2026-12-31T18:59:28Z",
 "archived": false,
-"stars": 328,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 341,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Comett1225/AbsentMotion/main/docs/logo.png",
@@ -12056,9 +12071,9 @@
 "added": "2026-11-10",
 "check": "preview",
 "trend": {
-"delta": 83,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 92,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -12106,7 +12121,7 @@
 "pushed_at": "2026-12-30T15:01:36Z",
 "archived": false,
 "stars": 118,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/dean9703111/auto-edit-workspace/main/dev/site/og-image.jpg",
@@ -12130,8 +12145,8 @@
 "check": "preview",
 "trend": {
 "delta": 8,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -12168,7 +12183,7 @@
 "pushed_at": "2026-12-11T06:23:34Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/YizukiAme/fish6000/main/docs/images/cover.jpg",
@@ -12226,7 +12241,7 @@
 "pushed_at": "2026-11-10T21:45:26Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -12282,7 +12297,7 @@
 "pushed_at": "2026-11-14T15:03:42Z",
 "archived": false,
 "stars": 27,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/rudra-xi/ember-lace/main/public/preview.png",
@@ -12337,7 +12352,7 @@
 "pushed_at": "2026-11-18T13:17:31Z",
 "archived": false,
 "stars": 11,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/ryanchen722/motionshelf/main/docs/screenshot.png",
@@ -12395,7 +12410,7 @@
 "pushed_at": "2026-12-05T16:44:10Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Hirushikanth/Theater-Simulator/main/docs/screenshots/joc-atmos.png",
@@ -12452,7 +12467,7 @@
 "pushed_at": "2026-12-17T14:16:34Z",
 "archived": false,
 "stars": 86,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -12512,10 +12527,10 @@
 "url": "https://github.com/rehan-devs/drip-and-garlic",
 "license": "MIT",
 "created_at": "2026-04-02T05:44:21Z",
-"pushed_at": "2026-12-30T21:48:17Z",
+"pushed_at": "2026-12-31T21:47:56Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -12583,7 +12598,7 @@
 "pushed_at": "2026-04-12T13:10:40Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -12661,7 +12676,7 @@
 "pushed_at": "2026-04-27T16:06:56Z",
 "archived": false,
 "stars": 44,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/TaewoooPark/NODEPROMPT/main/public/screenshots/sphere.png",
@@ -12714,7 +12729,7 @@
 "pushed_at": "2026-10-18T15:28:43Z",
 "archived": false,
 "stars": 16,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -12764,10 +12779,10 @@
 "url": "https://github.com/Shinigami92/Fractr",
 "license": "MIT",
 "created_at": "2026-04-11T19:03:54Z",
-"pushed_at": "2026-12-29T20:09:01Z",
+"pushed_at": "2026-12-31T16:08:00Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Shinigami92/Fractr/main/public/screenshots/mandelbulb.webp",
@@ -12820,7 +12835,7 @@
 "pushed_at": "2026-12-29T21:37:02Z",
 "archived": false,
 "stars": 12,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -12880,7 +12895,7 @@
 "pushed_at": "2026-05-15T14:04:40Z",
 "archived": false,
 "stars": 72,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -12935,7 +12950,7 @@
 "pushed_at": "2026-12-02T23:47:46Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/highsierralabs/Synthwave_City/main/docs/screenshots/skyline.png",
@@ -12998,7 +13013,7 @@
 "pushed_at": "2026-11-25T19:48:30Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/moisesaguiarjunior/handcrafted_flutter/main/docs/assets/leather-mark.png",
@@ -13053,7 +13068,7 @@
 "pushed_at": "2026-11-16T03:14:22Z",
 "archived": false,
 "stars": 26,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/MartinDelophy/yusi-wet-denier-lab/main/docs/images/desktop-studio.png",
@@ -13110,7 +13125,7 @@
 "pushed_at": "2026-12-15T03:58:50Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Richman-Tan/hollowtide/main/docs/icon.png",
@@ -13169,7 +13184,7 @@
 "pushed_at": "2026-12-02T17:31:59Z",
 "archived": false,
 "stars": 151,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/ma1902056219-coder/openpixel/main/docs/assets/openpixel-banner.gif",
@@ -13226,7 +13241,7 @@
 "pushed_at": "2026-11-18T07:46:54Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/MartinDelophy/fabric-tear-lab/main/docs/preview-desktop.jpg",
@@ -13246,7 +13261,7 @@
 "level": 2,
 "env_text": "Node.js 프로젝트 (내려받아 npm 설치 후 실행)",
 "first_seen": "2026-11-18T02:53:36Z",
-"last_checked": "2026-12-17T01:46:38Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-11-18",
 "check": "preview",
 "trend": null,
@@ -13282,7 +13297,7 @@
 "pushed_at": "2026-12-29T22:38:19Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Keshav-Madhav/tidewall/main/assets/icon-1024.png",
@@ -13302,7 +13317,7 @@
 "level": 2,
 "env_text": "코드 저장소 (실행 방법은 README 확인)",
 "first_seen": "2026-11-19T02:32:48Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-11-19",
 "check": "preview",
 "trend": null,
@@ -13343,7 +13358,7 @@
 "pushed_at": "2026-11-27T12:37:24Z",
 "archived": false,
 "stars": 59,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -13400,7 +13415,7 @@
 "pushed_at": "2026-12-29T11:01:50Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/lucascodev/orquestra-office/main/docs/images/sede.gif",
@@ -13460,7 +13475,7 @@
 "pushed_at": "2026-12-30T09:03:33Z",
 "archived": false,
 "stars": 152,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Ivan666jjj/yuanmingyuan-restoration/main/public/images/restorations/dashuifa.webp",
@@ -13483,9 +13498,9 @@
 "added": "2026-11-21",
 "check": "preview",
 "trend": {
-"delta": 6,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 5,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -13518,7 +13533,7 @@
 "pushed_at": "2026-12-22T14:35:25Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/syydaniel/xiaoka/main/docs/xiaoka.png",
@@ -13578,7 +13593,7 @@
 "pushed_at": "2026-12-27T21:45:12Z",
 "archived": false,
 "stars": 254,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -13602,8 +13617,8 @@
 "check": "preview",
 "trend": {
 "delta": 12,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -13640,7 +13655,7 @@
 "pushed_at": "2026-03-21T15:24:13Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Lumina-GL/lumina-gl/refs/heads/main/public/lumina-gl.png",
@@ -13702,7 +13717,7 @@
 "pushed_at": "2026-04-02T17:42:34Z",
 "archived": false,
 "stars": 24,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/caefale/WpfConfetti/master/assets/preview.gif",
@@ -13765,7 +13780,7 @@
 "pushed_at": "2026-08-06T21:55:38Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -13821,7 +13836,7 @@
 "pushed_at": "2026-03-24T22:33:36Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/jordanlyall/re-frame/main/docs/gallery/lago-genesis-squiggle.jpg",
@@ -13871,10 +13886,10 @@
 "url": "https://github.com/hyperlogue/catchlight",
 "license": "Apache-2.0",
 "created_at": "2026-09-07T02:43:40Z",
-"pushed_at": "2026-12-30T05:36:43Z",
+"pushed_at": "2026-12-31T21:25:33Z",
 "archived": false,
-"stars": 397,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 401,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/hyperlogue/catchlight/main/assets/title.jpg",
@@ -13897,9 +13912,9 @@
 "added": "2026-11-23",
 "check": "preview",
 "trend": {
-"delta": 21,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 22,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -13935,7 +13950,7 @@
 "pushed_at": "2026-11-27T02:10:57Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/saarthak314/desmeows/main/docs/screenshot.png",
@@ -13990,7 +14005,7 @@
 "pushed_at": "2026-11-25T13:08:31Z",
 "archived": false,
 "stars": 37,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -14051,7 +14066,7 @@
 "pushed_at": "2026-12-30T18:51:57Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/axnast/Windbench/main/docs/demo.gif",
@@ -14105,7 +14120,7 @@
 "pushed_at": "2026-12-29T14:48:22Z",
 "archived": false,
 "stars": 292,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/shizaishiwo323/scroll-remote/main/docs/demo-sync.en.gif",
@@ -14128,9 +14143,9 @@
 "added": "2026-11-27",
 "check": "preview",
 "trend": {
-"delta": 12,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 10,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -14176,10 +14191,10 @@
 "url": "https://github.com/finnmckenty/NTSCRT",
 "license": "GPL-3.0",
 "created_at": "2026-07-18T21:52:24Z",
-"pushed_at": "2026-12-30T03:45:14Z",
+"pushed_at": "2026-12-31T18:02:54Z",
 "archived": false,
-"stars": 942,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 998,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/finnmckenty/NTSCRT/main/docs/header.webp",
@@ -14203,9 +14218,9 @@
 "added": "2026-11-29",
 "check": "preview",
 "trend": {
-"delta": 13,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 65,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -14238,10 +14253,10 @@
 "url": "https://github.com/Fengzdadi/gitropolis",
 "license": "MIT",
 "created_at": "2026-10-20T02:16:15Z",
-"pushed_at": "2026-12-28T20:35:44Z",
+"pushed_at": "2026-12-31T21:22:32Z",
 "archived": false,
 "stars": 32,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Fengzdadi/gitropolis/main/docs/media/hero.gif",
@@ -14307,7 +14322,7 @@
 "pushed_at": "2026-12-22T20:25:58Z",
 "archived": false,
 "stars": 22,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/sandover/plasmite/main/docs/images/ui/pool-map.gif",
@@ -14363,7 +14378,7 @@
 "pushed_at": "2026-02-06T17:49:41Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/rudra-xi/night-dream/master/public/preview.png",
@@ -14413,7 +14428,7 @@
 "pushed_at": "2026-02-08T02:16:04Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://i0.hdslb.com/bfs/archive/1f2ebf27fda7654932081837b699d8c217abbc5b.jpg",
@@ -14470,8 +14485,8 @@
 "created_at": "2026-02-04T15:31:35Z",
 "pushed_at": "2026-02-05T08:18:59Z",
 "archived": false,
-"stars": 86,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 85,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -14529,7 +14544,7 @@
 "pushed_at": "2026-02-26T13:30:19Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -14583,7 +14598,7 @@
 "pushed_at": "2026-02-09T07:28:22Z",
 "archived": false,
 "stars": 11,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -14647,7 +14662,7 @@
 "pushed_at": "2026-10-23T15:33:23Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/arcanorca/boids-in-the-blue/main/docs/screenshots/refined-pixel.jpg",
@@ -14695,7 +14710,7 @@
 "pushed_at": "2026-08-23T17:33:16Z",
 "archived": false,
 "stars": 16,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/minad/emacs-shader-demo/main/screenshot.png?raw=true",
@@ -14753,7 +14768,7 @@
 "pushed_at": "2026-02-17T03:04:01Z",
 "archived": false,
 "stars": 9,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -14808,7 +14823,7 @@
 "pushed_at": "2026-08-06T20:39:48Z",
 "archived": false,
 "stars": 13,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/OctaHive/nezumo/main/docs/assets/nezumo-board.png",
@@ -14862,7 +14877,7 @@
 "pushed_at": "2026-03-09T13:35:39Z",
 "archived": false,
 "stars": 128,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/houmahani/codrops-depth-gallery/main/resources/screenshot.jpg",
@@ -14933,7 +14948,7 @@
 "pushed_at": "2026-03-16T22:26:41Z",
 "archived": false,
 "stars": 14,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/satvisorcom/satvisor/master/docs/screenshots/main.webp",
@@ -14995,7 +15010,7 @@
 "pushed_at": "2026-08-07T16:21:20Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -15049,7 +15064,7 @@
 "pushed_at": "2026-12-30T02:39:10Z",
 "archived": false,
 "stars": 129,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/jeffstudio-dev/Jeff-FX-forge/main/docs/readme/cover.webp",
@@ -15105,10 +15120,10 @@
 "url": "https://github.com/gokayfem/glsl-studies",
 "license": "MIT",
 "created_at": "2026-11-27T09:15:43Z",
-"pushed_at": "2026-12-30T23:49:07Z",
+"pushed_at": "2026-12-31T08:26:53Z",
 "archived": false,
-"stars": 2430,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 2447,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/gokayfem/glsl-studies/releases/download/readme-previews-v1/mechanical-01.webp",
@@ -15132,9 +15147,9 @@
 "added": "2026-11-30",
 "check": "preview",
 "trend": {
-"delta": 114,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 110,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -15180,10 +15195,10 @@
 "url": "https://github.com/StarKnightt/golden-line",
 "license": "MIT",
 "created_at": "2026-11-29T06:59:58Z",
-"pushed_at": "2026-12-22T15:08:18Z",
+"pushed_at": "2026-12-31T17:43:28Z",
 "archived": false,
-"stars": 472,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 475,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/StarKnightt/golden-line/master/media/reel.webp",
@@ -15207,9 +15222,9 @@
 "added": "2026-11-30",
 "check": "preview",
 "trend": {
-"delta": 27,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 26,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -15260,7 +15275,7 @@
 "pushed_at": "2026-12-01T14:31:25Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/wangshuosss34/vibe-knowledge-director/main/docs/hero.jpg",
@@ -15321,7 +15336,7 @@
 "pushed_at": "2026-11-29T17:45:17Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -15386,7 +15401,7 @@
 "pushed_at": "2026-12-30T16:01:48Z",
 "archived": false,
 "stars": 60,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Hensobo/earth-now/main/design/icon/png/earth-now-256.png",
@@ -15440,7 +15455,7 @@
 "pushed_at": "2026-11-30T05:54:04Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/boss-chang2026/gesture-christmas-tree/main/docs/screenshots/01-tree.jpg",
@@ -15498,7 +15513,7 @@
 "pushed_at": "2026-12-04T06:19:05Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/AnonymXXX/m5-aquarium/main/docs/images/aquarium.jpg",
@@ -15552,7 +15567,7 @@
 "pushed_at": "2026-12-07T07:53:39Z",
 "archived": false,
 "stars": 207,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/GordenSun/marble-drop-mv/main/docs/demo.gif",
@@ -15571,7 +15586,7 @@
 "level": 2,
 "env_text": "코드 저장소 (실행 방법은 README 확인)",
 "first_seen": "2026-12-02T16:49:18Z",
-"last_checked": "2026-12-17T01:46:38Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-12-02",
 "check": "preview",
 "trend": null,
@@ -15617,7 +15632,7 @@
 "pushed_at": "2026-12-03T09:24:03Z",
 "archived": false,
 "stars": 17,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/cff0562b-8b24-471e-a100-360fbaff8a3d",
@@ -15637,7 +15652,7 @@
 "level": 2,
 "env_text": "Node.js 프로젝트 (내려받아 npm 설치 후 실행)",
 "first_seen": "2026-12-03T20:59:20Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-12-03",
 "check": "preview",
 "trend": null,
@@ -15674,7 +15689,7 @@
 "pushed_at": "2026-12-20T05:05:57Z",
 "archived": false,
 "stars": 11,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -15730,7 +15745,7 @@
 "pushed_at": "2026-12-12T19:34:41Z",
 "archived": false,
 "stars": 181,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/a0s/ascii-reef/main/docs/demo.gif",
@@ -15749,13 +15764,13 @@
 "level": 3,
 "env_text": "외부 프로그램·네이티브 환경 (Swift)",
 "first_seen": "2026-12-03T20:59:20Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-12-03",
 "check": "preview",
 "trend": {
 "delta": 7,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -15793,7 +15808,7 @@
 "pushed_at": "2026-12-24T15:10:26Z",
 "archived": false,
 "stars": 61,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/mad4j/book-mdpc/master/examples/volume1/alice_in_wonderland/alice-in-wonderland.png",
@@ -15853,7 +15868,7 @@
 "pushed_at": "2026-09-15T03:49:21Z",
 "archived": false,
 "stars": 568,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Timo8848/gesture-Christmas_tree-3d_with_photo/main/assets/og-image.png",
@@ -15878,9 +15893,9 @@
 "added": "2026-12-07",
 "check": "preview",
 "trend": {
-"delta": 22,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 14,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -15922,7 +15937,7 @@
 "pushed_at": "2026-07-25T13:40:36Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/HAKORADev/Cursor_Flame/main/assets/Flame_Tail.gif",
@@ -15979,7 +15994,7 @@
 "pushed_at": "2026-01-25T18:09:05Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -16029,8 +16044,8 @@
 "created_at": "2026-01-18T07:45:48Z",
 "pushed_at": "2026-06-21T15:40:57Z",
 "archived": false,
-"stars": 300,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 301,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -16053,9 +16068,9 @@
 "added": "2026-12-07",
 "check": "preview",
 "trend": {
-"delta": 9,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"delta": 10,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -16089,7 +16104,7 @@
 "pushed_at": "2026-09-10T14:18:22Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/nickscha/shade_it/main/assets/shade_it_debug_ui.png",
@@ -16149,7 +16164,7 @@
 "pushed_at": "2026-01-26T10:49:25Z",
 "archived": false,
 "stars": 31,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/rudra-xi/silk-slip/master/public/preview.png",
@@ -16210,7 +16225,7 @@
 "pushed_at": "2026-12-12T12:50:34Z",
 "archived": false,
 "stars": 24,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -16264,7 +16279,7 @@
 "pushed_at": "2026-12-23T13:28:38Z",
 "archived": false,
 "stars": 115,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/xjsbx8/mochi-tree/main/docs/cover.jpg",
@@ -16329,7 +16344,7 @@
 "pushed_at": "2026-12-08T10:39:08Z",
 "archived": false,
 "stars": 104,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/excepterr/asciieye/main/screenshots/violet.png",
@@ -16391,7 +16406,7 @@
 "pushed_at": "2026-12-15T07:24:51Z",
 "archived": false,
 "stars": 125,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/chanlyccc/VibeFilming/main/docs/examples/studio-editor.jpg",
@@ -16447,7 +16462,7 @@
 "pushed_at": "2026-12-07T18:21:15Z",
 "archived": false,
 "stars": 30,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Postrediori/OceanSimulation/master/images/ocean.png",
@@ -16506,7 +16521,7 @@
 "pushed_at": "2026-12-08T18:33:14Z",
 "archived": false,
 "stars": 88,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/AlexArrufat/ghostty-lantern-cursor/main/assets/shell.gif",
@@ -16567,8 +16582,8 @@
 "created_at": "2023-10-29T09:38:44Z",
 "pushed_at": "2026-12-16T06:07:23Z",
 "archived": false,
-"stars": 45,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 46,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/pgaskin/windy/master/app/src/main/res/drawable/windy_blue.jpg",
@@ -16630,7 +16645,7 @@
 "pushed_at": "2026-12-08T19:09:04Z",
 "archived": false,
 "stars": 18,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/iamtechartist/pixel-art-lightning-farm/main/docs/preview.jpg",
@@ -16701,7 +16716,7 @@
 "pushed_at": "2026-12-20T11:52:39Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/healthlabstech/opencell/main/public/media/step-result.webp",
@@ -16755,7 +16770,7 @@
 "pushed_at": "2026-12-30T18:40:34Z",
 "archived": false,
 "stars": 25,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -16808,7 +16823,7 @@
 "pushed_at": "2026-12-10T06:37:34Z",
 "archived": false,
 "stars": 64,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/paolotosolini/nano-banana-3-layer-explode/main/docs/demo.webp",
@@ -16830,12 +16845,7 @@
 "last_checked": "2026-12-28T00:19:54Z",
 "added": "2026-12-10",
 "check": "preview",
-"trend": {
-"delta": 5,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
-"days": 7.0
-},
+"trend": null,
 "trend_note": null,
 "x_ids": [],
 "sources": [
@@ -16870,7 +16880,7 @@
 "pushed_at": "2026-12-12T15:46:36Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/yzh888/starlit-memories/main/docs/hands.gif",
@@ -16926,7 +16936,7 @@
 "pushed_at": "2025-12-16T09:32:23Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/ilesinge/audiotype/main/ok.gif",
@@ -16986,7 +16996,7 @@
 "pushed_at": "2026-06-02T02:24:35Z",
 "archived": false,
 "stars": 56,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/IrfanulM/BananaSlice/main/public/logo_cropped.png",
@@ -17040,7 +17050,7 @@
 "pushed_at": "2025-12-13T06:52:44Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -17098,7 +17108,7 @@
 "pushed_at": "2026-12-18T17:07:10Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -17149,7 +17159,7 @@
 "pushed_at": "2025-12-19T10:15:36Z",
 "archived": false,
 "stars": 59,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://tympanus.net/codrops/wp-content/uploads/2025/12/onscrolltextmotion.jpg",
@@ -17202,7 +17212,7 @@
 "pushed_at": "2025-12-21T20:00:42Z",
 "archived": false,
 "stars": 16,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Zqysl/liquid-glass-webgl/main/public/demo.png",
@@ -17256,8 +17266,8 @@
 "created_at": "2025-12-28T09:30:48Z",
 "pushed_at": "2026-06-17T04:40:27Z",
 "archived": false,
-"stars": 286,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 287,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/SahilK-027/Elemental-Serenity/main/elemental_serenity.jpg",
@@ -17316,7 +17326,7 @@
 "pushed_at": "2026-04-19T12:57:22Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://github.com/user-attachments/assets/922d4f9c-c5cc-4a64-9280-d81c4cc63b4e",
@@ -17375,7 +17385,7 @@
 "pushed_at": "2026-12-29T11:06:55Z",
 "archived": false,
 "stars": 34,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -17431,7 +17441,7 @@
 "pushed_at": "2026-12-13T20:28:34Z",
 "archived": false,
 "stars": 14,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/RWitzner/cloud-forest-vivarium/main/docs/gallery/cloud-forest.webp",
@@ -17492,7 +17502,7 @@
 "pushed_at": "2026-12-14T08:49:49Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/ruohan0713/PaperEgret/main/brand/icon.png",
@@ -17549,10 +17559,10 @@
 "url": "https://github.com/Hayato1031/asobi",
 "license": "MIT",
 "created_at": "2026-11-11T13:06:57Z",
-"pushed_at": "2026-12-30T12:11:37Z",
+"pushed_at": "2027-01-01T01:38:17Z",
 "archived": false,
 "stars": 52,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Hayato1031/asobi/main/docs/readme/header.png",
@@ -17576,8 +17586,8 @@
 "check": "preview",
 "trend": {
 "delta": 5,
-"from": "2026-12-24T01:26:47Z",
-"to": "2026-12-31T01:42:28Z",
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
 "days": 7.0
 },
 "trend_note": null,
@@ -17613,7 +17623,7 @@
 "pushed_at": "2026-12-22T10:52:19Z",
 "archived": false,
 "stars": 17,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/shalenchanka/TheVilnius/main/game/public/social/home.jpg",
@@ -17632,7 +17642,7 @@
 "level": 2,
 "env_text": "코드 저장소 (실행 방법은 README 확인)",
 "first_seen": "2026-12-17T01:46:38Z",
-"last_checked": "2026-12-17T01:46:38Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-12-17",
 "check": "preview",
 "trend": null,
@@ -17667,7 +17677,7 @@
 "pushed_at": "2026-12-25T04:53:49Z",
 "archived": false,
 "stars": 16,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/maxliebscher/Fachwerk3D/main/docs/media/house-loop.gif",
@@ -17686,7 +17696,7 @@
 "level": 2,
 "env_text": "Node.js 프로젝트 (내려받아 npm 설치 후 실행)",
 "first_seen": "2026-12-18T00:31:57Z",
-"last_checked": "2026-12-18T00:31:57Z",
+"last_checked": "2027-01-01T01:59:41Z",
 "added": "2026-12-18",
 "check": "preview",
 "trend": null,
@@ -17729,7 +17739,7 @@
 "pushed_at": "2026-12-08T00:34:12Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/shane-jacobeen/schema3d/main/client/public/images/demo.gif",
@@ -17798,7 +17808,7 @@
 "pushed_at": "2026-10-29T23:28:26Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/europanite/webcam-to-avatar/main/assets/images/web_ui.png",
@@ -17852,7 +17862,7 @@
 "pushed_at": "2026-04-09T13:38:01Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -17917,7 +17927,7 @@
 "pushed_at": "2026-12-30T19:39:07Z",
 "archived": false,
 "stars": 11,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/andyed/scrutinizer2025/main/screenshots/v25_dashboard_overlay.png",
@@ -17969,7 +17979,7 @@
 "pushed_at": "2026-05-14T23:57:46Z",
 "archived": false,
 "stars": 106,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/silvernio/gpu-life/main/screenshots/banner.png",
@@ -18032,7 +18042,7 @@
 "pushed_at": "2026-12-27T21:22:46Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/willbearfruits/datamosh-gui/main/assets/showcase/preview-loop.gif",
@@ -18079,7 +18089,7 @@
 "pushed_at": "2026-12-19T15:57:35Z",
 "archived": false,
 "stars": 14,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/keemfinity/retro-motion-film/main/media/preview.webp",
@@ -18135,7 +18145,7 @@
 "pushed_at": "2026-12-27T14:35:55Z",
 "archived": false,
 "stars": 125,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/fralonra/wgshadertoy/master/doc/basic.png",
@@ -18197,7 +18207,7 @@
 "pushed_at": "2026-12-22T18:36:59Z",
 "archived": false,
 "stars": 20,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/iamtechartist/threejs-stained-glass-animals/main/docs/preview.jpg",
@@ -18257,7 +18267,7 @@
 "pushed_at": "2026-12-27T05:56:28Z",
 "archived": false,
 "stars": 4,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/plasticmind/polymer/main/site/preview.webp",
@@ -18314,7 +18324,7 @@
 "pushed_at": "2026-12-25T14:09:28Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Sia-Archer/little-toys/main/snow-post/media/demo.webp",
@@ -18365,7 +18375,7 @@
 "pushed_at": "2026-12-23T06:38:24Z",
 "archived": false,
 "stars": 19,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/goodside/pelican-20k/main/docs/preview.jpg",
@@ -18426,7 +18436,7 @@
 "pushed_at": "2026-12-30T13:26:21Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/ruby898/snowfall-card/main/preview.jpg",
@@ -18493,10 +18503,10 @@
 "url": "https://github.com/dogukanerguner/vithree",
 "license": "MIT",
 "created_at": "2026-12-23T11:30:10Z",
-"pushed_at": "2026-12-31T00:56:55Z",
+"pushed_at": "2026-12-31T21:58:20Z",
 "archived": false,
 "stars": 17,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/dogukanerguner/vithree/main/docs/media/catch-with-json.gif",
@@ -18558,8 +18568,8 @@
 "created_at": "2026-09-23T04:04:13Z",
 "pushed_at": "2026-12-26T08:57:09Z",
 "archived": false,
-"stars": 2540,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 2543,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -18581,8 +18591,13 @@
 "last_checked": "2026-12-25T01:18:34Z",
 "added": "2026-12-25",
 "check": "preview",
-"trend": null,
-"trend_note": "집계 중",
+"trend": {
+"delta": 36,
+"from": "2026-12-25T01:18:34Z",
+"to": "2027-01-01T01:59:41Z",
+"days": 7.0
+},
+"trend_note": null,
 "x_ids": [],
 "sources": [
 "updated:t-motion-graphics",
@@ -18616,7 +18631,7 @@
 "pushed_at": "2026-12-26T17:20:57Z",
 "archived": false,
 "stars": 54,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -18641,7 +18656,7 @@
 "added": "2026-12-25",
 "check": "preview",
 "trend": null,
-"trend_note": "집계 중",
+"trend_note": null,
 "x_ids": [],
 "sources": [
 "updated:t-webgl",
@@ -18671,7 +18686,7 @@
 "pushed_at": "2026-12-24T01:56:34Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Sam1983Aing/yugure-do/main/preview.jpg",
@@ -18694,7 +18709,7 @@
 "added": "2026-12-25",
 "check": "preview",
 "trend": null,
-"trend_note": "집계 중",
+"trend_note": null,
 "x_ids": [],
 "sources": [
 "new:t-webgl",
@@ -18729,7 +18744,7 @@
 "pushed_at": "2026-12-24T06:35:27Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/nurikw3/kinoform/main/docs/demo.gif",
@@ -18752,7 +18767,7 @@
 "added": "2026-12-25",
 "check": "preview",
 "trend": null,
-"trend_note": "집계 중",
+"trend_note": null,
 "x_ids": [],
 "sources": [
 "new:t-threejs"
@@ -18797,7 +18812,7 @@
 "pushed_at": "2026-12-26T16:55:15Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/nirajkhetre/earmark/main/docs/banner.webp",
@@ -18848,7 +18863,7 @@
 "pushed_at": "2026-12-25T12:32:31Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -18905,10 +18920,10 @@
 "url": "https://github.com/sharknado55/afterglow",
 "license": "GPL-3.0",
 "created_at": "2026-12-26T00:00:14Z",
-"pushed_at": "2026-12-30T21:49:43Z",
+"pushed_at": "2026-12-31T22:35:37Z",
 "archived": false,
-"stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 7,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/sharknado55/afterglow/main/docs/images/poster.jpg",
@@ -18966,7 +18981,7 @@
 "pushed_at": "2026-01-06T17:37:17Z",
 "archived": false,
 "stars": 6,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/rudra-xi/flicker-bar-site/master/public/preview.jpeg",
@@ -19031,7 +19046,7 @@
 "pushed_at": "2026-03-14T10:45:52Z",
 "archived": false,
 "stars": 5,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/ToledoEM/field_generation/main/img/gui.png",
@@ -19083,7 +19098,7 @@
 "pushed_at": "2026-04-22T16:03:08Z",
 "archived": false,
 "stars": 323,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -19145,7 +19160,7 @@
 "pushed_at": "2026-11-20T15:11:17Z",
 "archived": false,
 "stars": 31,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/steampower33/XPBD-Cloth/master/docs/media/thumbnail.png",
@@ -19201,7 +19216,7 @@
 "pushed_at": "2026-11-11T05:21:05Z",
 "archived": false,
 "stars": 7,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/afolkest/elliptica/main/examples/Folkestad_electrogeneis_elliptica.jpg",
@@ -19257,7 +19272,7 @@
 "pushed_at": "2026-01-06T17:34:55Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/rudra-xi/am-i-here-or-not/master/public/preview.jpeg",
@@ -19318,8 +19333,8 @@
 "created_at": "2026-12-27T20:51:38Z",
 "pushed_at": "2026-12-28T08:20:02Z",
 "archived": false,
-"stars": 1149,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 1251,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/EddizEge/nobody/main/docs/ages.jpg",
@@ -19379,10 +19394,10 @@
 "url": "https://github.com/Hada45/Open-Motion",
 "license": "GPL-3.0",
 "created_at": "2026-07-11T13:05:28Z",
-"pushed_at": "2026-12-31T01:43:43Z",
+"pushed_at": "2026-12-31T01:50:02Z",
 "archived": false,
-"stars": 44,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 46,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/Hada45/Open-Motion/main/docs/logo.png",
@@ -19438,7 +19453,7 @@
 "pushed_at": "2026-12-28T11:10:09Z",
 "archived": false,
 "stars": 8,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/AatmanAJ/muse-film/main/docs/preview.png",
@@ -19493,7 +19508,7 @@
 "pushed_at": "2026-12-28T11:13:10Z",
 "archived": false,
 "stars": 10,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/lennystepn-hue/night-train/main/docs/preview.webp",
@@ -19549,7 +19564,7 @@
 "pushed_at": "2026-12-29T19:48:09Z",
 "archived": false,
 "stars": 30,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/kaushikharsh99/skemora/main/docs/media/showcase-home.jpg",
@@ -19605,8 +19620,8 @@
 "created_at": "2026-12-28T06:06:43Z",
 "pushed_at": "2026-12-29T04:11:37Z",
 "archived": false,
-"stars": 26,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 29,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/antfu/vgpu-fluted-glass/main/docs/playground-hero.png",
@@ -19655,10 +19670,10 @@
 "url": "https://github.com/mizorewww/aniterial",
 "license": "MIT",
 "created_at": "2026-12-29T05:56:28Z",
-"pushed_at": "2026-12-31T01:43:30Z",
+"pushed_at": "2027-01-01T02:01:52Z",
 "archived": false,
-"stars": 25,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 30,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -19684,7 +19699,8 @@
 "trend_note": "집계 중",
 "x_ids": [],
 "sources": [
-"new:t-css-animation"
+"new:t-css-animation",
+"updated:t-css-animation"
 ]
 },
 {
@@ -19710,8 +19726,8 @@
 "created_at": "2026-12-29T15:24:14Z",
 "pushed_at": "2026-12-29T21:31:45Z",
 "archived": false,
-"stars": 20,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars": 23,
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": "https://raw.githubusercontent.com/SyntaxDiffusion/ideogram-deforum/main/docs/deforum_is_back.webp",
@@ -19767,7 +19783,7 @@
 "pushed_at": "2026-12-30T14:45:07Z",
 "archived": false,
 "stars": 3,
-"stars_at": "2026-12-31T01:42:28Z",
+"stars_at": "2027-01-01T01:59:41Z",
 "gone": false
 },
 "thumb": null,
@@ -19794,6 +19810,127 @@
 "x_ids": [],
 "sources": [
 "new:t-generative-art"
+]
+},
+{
+"id": "gh:1518919037",
+"src": "gh",
+"slug": "caoqianism/yoke-air-radar",
+"author": "caoqianism",
+"title": "yoke-air-radar",
+"desc": "A tiny signal landscape for ESP32-C3. Wi-Fi shapes hills, Bluetooth LE draws shooting stars, and CSI sends ripples across the lake.",
+"topics": [
+"ambient-display",
+"bluetooth-low-energy",
+"creative-coding",
+"esp-idf",
+"esp32-c3",
+"generative-art",
+"remote-id",
+"st7789",
+"wifi-csi"
+],
+"kind": "effect",
+"repo": {
+"id": 1518919037,
+"full_name": "caoqianism/yoke-air-radar",
+"url": "https://github.com/caoqianism/yoke-air-radar",
+"license": "Apache-2.0",
+"created_at": "2026-12-31T02:52:13Z",
+"pushed_at": "2026-12-31T07:27:04Z",
+"archived": false,
+"stars": 8,
+"stars_at": "2027-01-01T01:59:41Z",
+"gone": false
+},
+"thumb": "https://raw.githubusercontent.com/caoqianism/yoke-air-radar/main/docs/assets/social.png",
+"demo_url": "https://caoqianism.github.io/yoke-air-radar/",
+"demo_ok": true,
+"preview_ok": true,
+"has_code": true,
+"has_prompt": false,
+"prompt_url": null,
+"prompt": "",
+"partial": false,
+"fx": [
+"etc"
+],
+"needs": [],
+"level": 3,
+"env_text": "외부 프로그램·네이티브 환경 (C)",
+"first_seen": "2027-01-01T01:59:41Z",
+"last_checked": "2027-01-01T01:59:41Z",
+"added": "2027-01-01",
+"check": "preview",
+"trend": null,
+"trend_note": "집계 중",
+"x_ids": [],
+"sources": [
+"new:t-generative-art",
+"new:t-creative-coding"
+]
+},
+{
+"id": "gh:1265605845",
+"src": "gh",
+"slug": "eric-rolph/packet-highway",
+"author": "eric-rolph",
+"title": "packet-highway",
+"desc": "3D network traffic visualizer that turns live packets and Wireshark .pcap files into cars on a highway.",
+"topics": [
+"3d-visualization",
+"cybersecurity",
+"fastapi",
+"javascript",
+"network-monitor",
+"network-visualization",
+"networking",
+"packet-sniffer",
+"pcap",
+"pcapng",
+"python",
+"scapy",
+"threejs",
+"traffic-analyzer",
+"wireshark"
+],
+"kind": "effect",
+"repo": {
+"id": 1265605845,
+"full_name": "eric-rolph/packet-highway",
+"url": "https://github.com/eric-rolph/packet-highway",
+"license": "MIT",
+"created_at": "2026-06-10T23:36:45Z",
+"pushed_at": "2026-12-31T19:47:56Z",
+"archived": false,
+"stars": 31,
+"stars_at": "2027-01-01T01:59:41Z",
+"gone": false
+},
+"thumb": "https://img.youtube.com/vi/yY2ITK-Wm18/maxresdefault.jpg",
+"demo_url": "https://eric-rolph.github.io/packet-highway/",
+"demo_ok": true,
+"preview_ok": true,
+"has_code": true,
+"has_prompt": false,
+"prompt_url": null,
+"prompt": "",
+"partial": false,
+"fx": [
+"3d"
+],
+"needs": [],
+"level": 2,
+"env_text": "코드 저장소 (실행 방법은 README 확인)",
+"first_seen": "2027-01-01T01:59:41Z",
+"last_checked": "2027-01-01T01:59:41Z",
+"added": "2027-01-01",
+"check": "preview",
+"trend": null,
+"trend_note": "집계 중",
+"x_ids": [],
+"sources": [
+"updated:t-threejs"
 ]
 }
 ]
